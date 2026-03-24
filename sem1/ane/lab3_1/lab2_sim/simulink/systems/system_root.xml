@@ -1,0 +1,2121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<System>
+  <P Name="Location">[-1920, -34, 0, 1021]</P>
+  <P Name="Open">on</P>
+  <P Name="ZoomFactor">40</P>
+  <P Name="ReportName">simulink-default.rpt</P>
+  <P Name="SIDHighWatermark">185</P>
+  <Block BlockType="Reference" Name="AC Voltage Source" SID="1">
+    <PortCounts lconn="1" rconn="1"/>
+    <P Name="Position">[400, -372, 435, -348]</P>
+    <P Name="ZOrder">1123</P>
+    <P Name="ForegroundColor">[0.066667, 0.611765, 0.039216]</P>
+    <P Name="LibraryVersion">10.0</P>
+    <P Name="FontName">Verdana</P>
+    <P Name="FontSize">11</P>
+    <P Name="SourceBlock">spsACVoltageSourceLib/AC Voltage Source</P>
+    <P Name="SourceType">AC Voltage Source</P>
+    <InstanceData>
+      <P Name="RTWMemSecFuncInitTerm">Inherit from model</P>
+      <P Name="RTWMemSecFuncExecute">Inherit from model</P>
+      <P Name="RTWMemSecDataConstants">Inherit from model</P>
+      <P Name="RTWMemSecDataInternal">Inherit from model</P>
+      <P Name="RTWMemSecDataParameters">Inherit from model</P>
+      <P Name="ContentPreviewEnabled">off</P>
+      <P Name="Amplitude">230*sqrt(2)</P>
+      <P Name="Phase">0</P>
+      <P Name="Frequency">50</P>
+      <P Name="SampleTime">0</P>
+      <P Name="Measurements">None</P>
+      <P Name="BusType">swing</P>
+      <P Name="Pref">10e3</P>
+      <P Name="Qref">0</P>
+      <P Name="Qmin">-inf</P>
+      <P Name="Qmax">+inf</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Reference" Name="AC Voltage Source1" SID="2">
+    <PortCounts lconn="1" rconn="1"/>
+    <P Name="Position">[400, -322, 435, -298]</P>
+    <P Name="ZOrder">1122</P>
+    <P Name="ForegroundColor">[0.066667, 0.611765, 0.039216]</P>
+    <P Name="LibraryVersion">10.0</P>
+    <P Name="FontName">Verdana</P>
+    <P Name="FontSize">11</P>
+    <P Name="SourceBlock">spsACVoltageSourceLib/AC Voltage Source</P>
+    <P Name="SourceType">AC Voltage Source</P>
+    <InstanceData>
+      <P Name="RTWMemSecFuncInitTerm">Inherit from model</P>
+      <P Name="RTWMemSecFuncExecute">Inherit from model</P>
+      <P Name="RTWMemSecDataConstants">Inherit from model</P>
+      <P Name="RTWMemSecDataInternal">Inherit from model</P>
+      <P Name="RTWMemSecDataParameters">Inherit from model</P>
+      <P Name="ContentPreviewEnabled">off</P>
+      <P Name="Amplitude">230*sqrt(2)</P>
+      <P Name="Phase">120</P>
+      <P Name="Frequency">50</P>
+      <P Name="SampleTime">0</P>
+      <P Name="Measurements">None</P>
+      <P Name="BusType">swing</P>
+      <P Name="Pref">10e3</P>
+      <P Name="Qref">0</P>
+      <P Name="Qmin">-inf</P>
+      <P Name="Qmax">+inf</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Reference" Name="AC Voltage Source2" SID="3">
+    <PortCounts lconn="1" rconn="1"/>
+    <P Name="Position">[400, -272, 435, -248]</P>
+    <P Name="ZOrder">1121</P>
+    <P Name="ForegroundColor">[0.066667, 0.611765, 0.039216]</P>
+    <P Name="LibraryVersion">10.0</P>
+    <P Name="FontName">Verdana</P>
+    <P Name="FontSize">11</P>
+    <P Name="SourceBlock">spsACVoltageSourceLib/AC Voltage Source</P>
+    <P Name="SourceType">AC Voltage Source</P>
+    <InstanceData>
+      <P Name="RTWMemSecFuncInitTerm">Inherit from model</P>
+      <P Name="RTWMemSecFuncExecute">Inherit from model</P>
+      <P Name="RTWMemSecDataConstants">Inherit from model</P>
+      <P Name="RTWMemSecDataInternal">Inherit from model</P>
+      <P Name="RTWMemSecDataParameters">Inherit from model</P>
+      <P Name="ContentPreviewEnabled">off</P>
+      <P Name="Amplitude">230*sqrt(2)</P>
+      <P Name="Phase">-120</P>
+      <P Name="Frequency">50</P>
+      <P Name="SampleTime">0</P>
+      <P Name="Measurements">None</P>
+      <P Name="BusType">swing</P>
+      <P Name="Pref">10e3</P>
+      <P Name="Qref">0</P>
+      <P Name="Qmin">-inf</P>
+      <P Name="Qmax">+inf</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Reference" Name="AC Voltage Source3" SID="127">
+    <PortCounts lconn="1" rconn="1"/>
+    <P Name="Position">[305, -1077, 340, -1053]</P>
+    <P Name="ZOrder">4525</P>
+    <P Name="ForegroundColor">[0.066667, 0.611765, 0.039216]</P>
+    <P Name="LibraryVersion">10.0</P>
+    <P Name="FontName">Verdana</P>
+    <P Name="FontSize">11</P>
+    <P Name="SourceBlock">spsACVoltageSourceLib/AC Voltage Source</P>
+    <P Name="SourceType">AC Voltage Source</P>
+    <InstanceData>
+      <P Name="RTWMemSecFuncInitTerm">Inherit from model</P>
+      <P Name="RTWMemSecFuncExecute">Inherit from model</P>
+      <P Name="RTWMemSecDataConstants">Inherit from model</P>
+      <P Name="RTWMemSecDataInternal">Inherit from model</P>
+      <P Name="RTWMemSecDataParameters">Inherit from model</P>
+      <P Name="ContentPreviewEnabled">off</P>
+      <P Name="Amplitude">230*sqrt(2)</P>
+      <P Name="Phase">0</P>
+      <P Name="Frequency">50</P>
+      <P Name="SampleTime">0</P>
+      <P Name="Measurements">None</P>
+      <P Name="BusType">swing</P>
+      <P Name="Pref">10e3</P>
+      <P Name="Qref">0</P>
+      <P Name="Qmin">-inf</P>
+      <P Name="Qmax">+inf</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Reference" Name="AC Voltage Source4" SID="128">
+    <PortCounts lconn="1" rconn="1"/>
+    <P Name="Position">[305, -1027, 340, -1003]</P>
+    <P Name="ZOrder">4524</P>
+    <P Name="ForegroundColor">[0.066667, 0.611765, 0.039216]</P>
+    <P Name="LibraryVersion">10.0</P>
+    <P Name="FontName">Verdana</P>
+    <P Name="FontSize">11</P>
+    <P Name="SourceBlock">spsACVoltageSourceLib/AC Voltage Source</P>
+    <P Name="SourceType">AC Voltage Source</P>
+    <InstanceData>
+      <P Name="RTWMemSecFuncInitTerm">Inherit from model</P>
+      <P Name="RTWMemSecFuncExecute">Inherit from model</P>
+      <P Name="RTWMemSecDataConstants">Inherit from model</P>
+      <P Name="RTWMemSecDataInternal">Inherit from model</P>
+      <P Name="RTWMemSecDataParameters">Inherit from model</P>
+      <P Name="ContentPreviewEnabled">off</P>
+      <P Name="Amplitude">230*sqrt(2)</P>
+      <P Name="Phase">120</P>
+      <P Name="Frequency">50</P>
+      <P Name="SampleTime">0</P>
+      <P Name="Measurements">None</P>
+      <P Name="BusType">swing</P>
+      <P Name="Pref">10e3</P>
+      <P Name="Qref">0</P>
+      <P Name="Qmin">-inf</P>
+      <P Name="Qmax">+inf</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Reference" Name="AC Voltage Source5" SID="129">
+    <PortCounts lconn="1" rconn="1"/>
+    <P Name="Position">[305, -977, 340, -953]</P>
+    <P Name="ZOrder">4523</P>
+    <P Name="ForegroundColor">[0.066667, 0.611765, 0.039216]</P>
+    <P Name="LibraryVersion">10.0</P>
+    <P Name="FontName">Verdana</P>
+    <P Name="FontSize">11</P>
+    <P Name="SourceBlock">spsACVoltageSourceLib/AC Voltage Source</P>
+    <P Name="SourceType">AC Voltage Source</P>
+    <InstanceData>
+      <P Name="RTWMemSecFuncInitTerm">Inherit from model</P>
+      <P Name="RTWMemSecFuncExecute">Inherit from model</P>
+      <P Name="RTWMemSecDataConstants">Inherit from model</P>
+      <P Name="RTWMemSecDataInternal">Inherit from model</P>
+      <P Name="RTWMemSecDataParameters">Inherit from model</P>
+      <P Name="ContentPreviewEnabled">off</P>
+      <P Name="Amplitude">230*sqrt(2)</P>
+      <P Name="Phase">-120</P>
+      <P Name="Frequency">50</P>
+      <P Name="SampleTime">0</P>
+      <P Name="Measurements">None</P>
+      <P Name="BusType">swing</P>
+      <P Name="Pref">10e3</P>
+      <P Name="Qref">0</P>
+      <P Name="Qmin">-inf</P>
+      <P Name="Qmax">+inf</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Sum" Name="Add" SID="4">
+    <PortCounts in="2" out="1"/>
+    <P Name="Position">[475, -100, 515, -60]</P>
+    <P Name="ZOrder">1120</P>
+    <P Name="Inputs">|+-</P>
+  </Block>
+  <Block BlockType="Sum" Name="Add1" SID="5">
+    <PortCounts in="2" out="1"/>
+    <P Name="Position">[720, -95, 750, -65]</P>
+    <P Name="ZOrder">1124</P>
+    <P Name="Inputs">|++</P>
+  </Block>
+  <Block BlockType="Reference" Name="Asynchronous Machine&#xA;SI Units" SID="6">
+    <PortCounts in="1" out="1" lconn="3"/>
+    <P Name="Position">[1805, -384, 1885, -296]</P>
+    <P Name="ZOrder">1119</P>
+    <P Name="AttributesFormatString">\n</P>
+    <P Name="LibraryVersion">10</P>
+    <P Name="SourceBlock">spsAsynchronousMachineSIUnitsLib/Asynchronous Machine
+SI Units</P>
+    <P Name="SourceType">Asynchronous Machine</P>
+    <InstanceData>
+      <P Name="RTWMemSecFuncInitTerm">Inherit from model</P>
+      <P Name="RTWMemSecFuncExecute">Inherit from model</P>
+      <P Name="RTWMemSecDataConstants">Inherit from model</P>
+      <P Name="RTWMemSecDataInternal">Inherit from model</P>
+      <P Name="RTWMemSecDataParameters">Inherit from model</P>
+      <P Name="ContentPreviewEnabled">off</P>
+      <P Name="RotorType">Squirrel-cage</P>
+      <P Name="PresetModel">15:  5.4 HP (4KW)   400 V  50Hz 1430 RPM  </P>
+      <P Name="MechanicalLoad">Torque Tm</P>
+      <P Name="ShowDetailedParameters">on</P>
+      <P Name="ReferenceFrame">Rotor</P>
+      <P Name="Units">SI</P>
+      <P Name="MeasurementBus">off</P>
+      <P Name="NominalParameters">[4000 400 50]</P>
+      <P Name="VoltageRatio">1</P>
+      <P Name="Stator">[1.405 0.005839]</P>
+      <P Name="Rotor">[1.395 0.005839]</P>
+      <P Name="Cage1">[0.4155 0.002066]</P>
+      <P Name="Cage2">[0.4168 0.0003495]</P>
+      <P Name="Lm">0.1722</P>
+      <P Name="Mechanical">[0.0131 0.002985 2]</P>
+      <P Name="PolePairs">2</P>
+      <P Name="InitialConditions">[1 0 0 0 0 0 0 0]</P>
+      <P Name="SimulateSaturation">off</P>
+      <P Name="Saturation">[14.03593122, 27.81365428, 53.79336849, 72.68890987, 97.98006896, 148.6815601, 215.7428561, 302.9841135, 428.7778367 ; 230, 322, 414, 460, 506, 552, 598, 644, 690]</P>
+      <P Name="LoadFlowParameters">1492000</P>
+      <P Name="TsPowergui">0</P>
+      <P Name="TsBlock">-1</P>
+      <P Name="IterativeModel">Forward Euler</P>
+      <P Name="IterativeDiscreteModel">Trapezoidal non iterative</P>
+      <P Name="Pmec">1.492e+006</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Reference" Name="CM_Ia" SID="7">
+    <PortCounts out="1" lconn="1" rconn="1"/>
+    <P Name="Position">[1470, -412, 1495, -388]</P>
+    <P Name="ZOrder">1118</P>
+    <P Name="NameLocation">top</P>
+    <P Name="LibraryVersion">10.0</P>
+    <P Name="FontName">Verdana</P>
+    <P Name="FontSize">11</P>
+    <P Name="SourceBlock">spsCurrentMeasurementLib/Current Measurement</P>
+    <P Name="SourceType">Current Measurement</P>
+    <InstanceData>
+      <P Name="RTWMemSecFuncInitTerm">Inherit from model</P>
+      <P Name="RTWMemSecFuncExecute">Inherit from model</P>
+      <P Name="RTWMemSecDataConstants">Inherit from model</P>
+      <P Name="RTWMemSecDataInternal">Inherit from model</P>
+      <P Name="RTWMemSecDataParameters">Inherit from model</P>
+      <P Name="ContentPreviewEnabled">off</P>
+      <P Name="PhasorSimulation">off</P>
+      <P Name="OutputType">Complex</P>
+      <P Name="PSBequivalent">0</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Reference" Name="CM_Ia1" SID="130">
+    <PortCounts out="1" lconn="1" rconn="1"/>
+    <P Name="Position">[1375, -1117, 1400, -1093]</P>
+    <P Name="ZOrder">4522</P>
+    <P Name="NameLocation">top</P>
+    <P Name="LibraryVersion">10.0</P>
+    <P Name="FontName">Verdana</P>
+    <P Name="FontSize">11</P>
+    <P Name="SourceBlock">spsCurrentMeasurementLib/Current Measurement</P>
+    <P Name="SourceType">Current Measurement</P>
+    <InstanceData>
+      <P Name="RTWMemSecFuncInitTerm">Inherit from model</P>
+      <P Name="RTWMemSecFuncExecute">Inherit from model</P>
+      <P Name="RTWMemSecDataConstants">Inherit from model</P>
+      <P Name="RTWMemSecDataInternal">Inherit from model</P>
+      <P Name="RTWMemSecDataParameters">Inherit from model</P>
+      <P Name="ContentPreviewEnabled">off</P>
+      <P Name="PhasorSimulation">off</P>
+      <P Name="OutputType">Complex</P>
+      <P Name="PSBequivalent">0</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Reference" Name="CM_Ib" SID="8">
+    <PortCounts out="1" lconn="1" rconn="1"/>
+    <P Name="Position">[1555, -377, 1580, -353]</P>
+    <P Name="ZOrder">1117</P>
+    <P Name="NameLocation">top</P>
+    <P Name="LibraryVersion">10.0</P>
+    <P Name="FontName">Verdana</P>
+    <P Name="FontSize">11</P>
+    <P Name="SourceBlock">spsCurrentMeasurementLib/Current Measurement</P>
+    <P Name="SourceType">Current Measurement</P>
+    <InstanceData>
+      <P Name="RTWMemSecFuncInitTerm">Inherit from model</P>
+      <P Name="RTWMemSecFuncExecute">Inherit from model</P>
+      <P Name="RTWMemSecDataConstants">Inherit from model</P>
+      <P Name="RTWMemSecDataInternal">Inherit from model</P>
+      <P Name="RTWMemSecDataParameters">Inherit from model</P>
+      <P Name="ContentPreviewEnabled">off</P>
+      <P Name="PhasorSimulation">off</P>
+      <P Name="OutputType">Complex</P>
+      <P Name="PSBequivalent">0</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Reference" Name="CM_Ib1" SID="131">
+    <PortCounts out="1" lconn="1" rconn="1"/>
+    <P Name="Position">[1460, -1082, 1485, -1058]</P>
+    <P Name="ZOrder">4521</P>
+    <P Name="NameLocation">top</P>
+    <P Name="LibraryVersion">10.0</P>
+    <P Name="FontName">Verdana</P>
+    <P Name="FontSize">11</P>
+    <P Name="SourceBlock">spsCurrentMeasurementLib/Current Measurement</P>
+    <P Name="SourceType">Current Measurement</P>
+    <InstanceData>
+      <P Name="RTWMemSecFuncInitTerm">Inherit from model</P>
+      <P Name="RTWMemSecFuncExecute">Inherit from model</P>
+      <P Name="RTWMemSecDataConstants">Inherit from model</P>
+      <P Name="RTWMemSecDataInternal">Inherit from model</P>
+      <P Name="RTWMemSecDataParameters">Inherit from model</P>
+      <P Name="ContentPreviewEnabled">off</P>
+      <P Name="PhasorSimulation">off</P>
+      <P Name="OutputType">Complex</P>
+      <P Name="PSBequivalent">0</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Reference" Name="CM_Ic" SID="9">
+    <PortCounts out="1" lconn="1" rconn="1"/>
+    <P Name="Position">[1615, -337, 1640, -313]</P>
+    <P Name="ZOrder">1116</P>
+    <P Name="NameLocation">top</P>
+    <P Name="LibraryVersion">10.0</P>
+    <P Name="FontName">Verdana</P>
+    <P Name="FontSize">11</P>
+    <P Name="SourceBlock">spsCurrentMeasurementLib/Current Measurement</P>
+    <P Name="SourceType">Current Measurement</P>
+    <InstanceData>
+      <P Name="RTWMemSecFuncInitTerm">Inherit from model</P>
+      <P Name="RTWMemSecFuncExecute">Inherit from model</P>
+      <P Name="RTWMemSecDataConstants">Inherit from model</P>
+      <P Name="RTWMemSecDataInternal">Inherit from model</P>
+      <P Name="RTWMemSecDataParameters">Inherit from model</P>
+      <P Name="ContentPreviewEnabled">off</P>
+      <P Name="PhasorSimulation">off</P>
+      <P Name="OutputType">Complex</P>
+      <P Name="PSBequivalent">0</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Reference" Name="CM_Ic1" SID="132">
+    <PortCounts out="1" lconn="1" rconn="1"/>
+    <P Name="Position">[1550, -1042, 1575, -1018]</P>
+    <P Name="ZOrder">4520</P>
+    <P Name="NameLocation">top</P>
+    <P Name="LibraryVersion">10.0</P>
+    <P Name="FontName">Verdana</P>
+    <P Name="FontSize">11</P>
+    <P Name="SourceBlock">spsCurrentMeasurementLib/Current Measurement</P>
+    <P Name="SourceType">Current Measurement</P>
+    <InstanceData>
+      <P Name="RTWMemSecFuncInitTerm">Inherit from model</P>
+      <P Name="RTWMemSecFuncExecute">Inherit from model</P>
+      <P Name="RTWMemSecDataConstants">Inherit from model</P>
+      <P Name="RTWMemSecDataInternal">Inherit from model</P>
+      <P Name="RTWMemSecDataParameters">Inherit from model</P>
+      <P Name="ContentPreviewEnabled">off</P>
+      <P Name="PhasorSimulation">off</P>
+      <P Name="OutputType">Complex</P>
+      <P Name="PSBequivalent">0</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Reference" Name="DC_link3" SID="10">
+    <PortCounts lconn="1" rconn="1"/>
+    <P Name="Position">[623, -340, 667, -280]</P>
+    <P Name="ZOrder">1115</P>
+    <P Name="BlockRotation">270</P>
+    <P Name="BlockMirror">on</P>
+    <P Name="NameLocation">left</P>
+    <P Name="ShowName">off</P>
+    <P Name="LibraryVersion">13.0</P>
+    <P Name="FontName">Arial</P>
+    <P Name="FontSize">12</P>
+    <P Name="SourceBlock">spsSeriesRLCBranchLib/Series RLC Branch</P>
+    <P Name="SourceType">Series RLC Branch</P>
+    <InstanceData>
+      <P Name="LConnTagsString">__new0</P>
+      <P Name="RConnTagsString">__new0</P>
+      <P Name="BranchType">C</P>
+      <P Name="Resistance">8</P>
+      <P Name="Inductance">0.01</P>
+      <P Name="SetiL0">off</P>
+      <P Name="InitialCurrent">0</P>
+      <P Name="Capacitance">[0.01]</P>
+      <P Name="Setx0">off</P>
+      <P Name="InitialVoltage">0</P>
+      <P Name="Measurements">None</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Reference" Name="DC_link5" SID="133">
+    <PortCounts lconn="1" rconn="1"/>
+    <P Name="Position">[1910, -1122, 1970, -1078]</P>
+    <P Name="ZOrder">4526</P>
+    <P Name="ShowName">off</P>
+    <P Name="LibraryVersion">13.0</P>
+    <P Name="FontName">Arial</P>
+    <P Name="FontSize">12</P>
+    <P Name="SourceBlock">spsSeriesRLCBranchLib/Series RLC Branch</P>
+    <P Name="SourceType">Series RLC Branch</P>
+    <InstanceData>
+      <P Name="LConnTagsString">__new0</P>
+      <P Name="RConnTagsString">__new0</P>
+      <P Name="BranchType">RL</P>
+      <P Name="Resistance">8</P>
+      <P Name="Inductance">0.01</P>
+      <P Name="SetiL0">off</P>
+      <P Name="InitialCurrent">0</P>
+      <P Name="Capacitance">[0.01]</P>
+      <P Name="Setx0">off</P>
+      <P Name="InitialVoltage">0</P>
+      <P Name="Measurements">None</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Reference" Name="DC_link6" SID="134">
+    <PortCounts lconn="1" rconn="1"/>
+    <P Name="Position">[1910, -1087, 1970, -1043]</P>
+    <P Name="ZOrder">4527</P>
+    <P Name="ShowName">off</P>
+    <P Name="LibraryVersion">13.0</P>
+    <P Name="FontName">Arial</P>
+    <P Name="FontSize">12</P>
+    <P Name="SourceBlock">spsSeriesRLCBranchLib/Series RLC Branch</P>
+    <P Name="SourceType">Series RLC Branch</P>
+    <InstanceData>
+      <P Name="LConnTagsString">__new0</P>
+      <P Name="RConnTagsString">__new0</P>
+      <P Name="BranchType">RL</P>
+      <P Name="Resistance">8</P>
+      <P Name="Inductance">0.01</P>
+      <P Name="SetiL0">off</P>
+      <P Name="InitialCurrent">0</P>
+      <P Name="Capacitance">[0.01]</P>
+      <P Name="Setx0">off</P>
+      <P Name="InitialVoltage">0</P>
+      <P Name="Measurements">None</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Reference" Name="DC_link7" SID="135">
+    <PortCounts lconn="1" rconn="1"/>
+    <P Name="Position">[528, -1045, 572, -985]</P>
+    <P Name="ZOrder">4519</P>
+    <P Name="BlockRotation">270</P>
+    <P Name="BlockMirror">on</P>
+    <P Name="NameLocation">left</P>
+    <P Name="ShowName">off</P>
+    <P Name="LibraryVersion">13.0</P>
+    <P Name="FontName">Arial</P>
+    <P Name="FontSize">12</P>
+    <P Name="SourceBlock">spsSeriesRLCBranchLib/Series RLC Branch</P>
+    <P Name="SourceType">Series RLC Branch</P>
+    <InstanceData>
+      <P Name="LConnTagsString">__new0</P>
+      <P Name="RConnTagsString">__new0</P>
+      <P Name="BranchType">C</P>
+      <P Name="Resistance">8</P>
+      <P Name="Inductance">0.01</P>
+      <P Name="SetiL0">off</P>
+      <P Name="InitialCurrent">0</P>
+      <P Name="Capacitance">[0.01]</P>
+      <P Name="Setx0">off</P>
+      <P Name="InitialVoltage">0</P>
+      <P Name="Measurements">None</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Reference" Name="DC_link8" SID="136">
+    <PortCounts lconn="1" rconn="1"/>
+    <P Name="Position">[1910, -1047, 1970, -1003]</P>
+    <P Name="ZOrder">4528</P>
+    <P Name="ShowName">off</P>
+    <P Name="LibraryVersion">13.0</P>
+    <P Name="FontName">Arial</P>
+    <P Name="FontSize">12</P>
+    <P Name="SourceBlock">spsSeriesRLCBranchLib/Series RLC Branch</P>
+    <P Name="SourceType">Series RLC Branch</P>
+    <InstanceData>
+      <P Name="LConnTagsString">__new0</P>
+      <P Name="RConnTagsString">__new0</P>
+      <P Name="BranchType">RL</P>
+      <P Name="Resistance">8</P>
+      <P Name="Inductance">0.01</P>
+      <P Name="SetiL0">off</P>
+      <P Name="InitialCurrent">0</P>
+      <P Name="Capacitance">[0.01]</P>
+      <P Name="Setx0">off</P>
+      <P Name="InitialVoltage">0</P>
+      <P Name="Measurements">None</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Reference" Name="Discrete&#xA;PI Controller" SID="11">
+    <PortCounts in="1" out="1"/>
+    <P Name="Position">[595, -104, 650, -56]</P>
+    <P Name="ZOrder">1114</P>
+    <P Name="LibraryVersion">12.0</P>
+    <P Name="FontName">Verdana</P>
+    <P Name="FontSize">11</P>
+    <P Name="SourceBlock">powerlib_extras/Discrete 
+Control Blocks/Discrete
+PI Controller</P>
+    <P Name="SourceType">Discrete PI Controller</P>
+    <InstanceData>
+      <P Name="RTWMemSecFuncInitTerm">Inherit from model</P>
+      <P Name="RTWMemSecFuncExecute">Inherit from model</P>
+      <P Name="RTWMemSecDataConstants">Inherit from model</P>
+      <P Name="RTWMemSecDataInternal">Inherit from model</P>
+      <P Name="RTWMemSecDataParameters">Inherit from model</P>
+      <P Name="ContentPreviewEnabled">off</P>
+      <P Name="Kp">0</P>
+      <P Name="Ki">0</P>
+      <P Name="Par_Limits">[inf -inf]</P>
+      <P Name="Init">0</P>
+      <P Name="Ts">50e-6</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Gain" Name="Gain" SID="180">
+    <P Name="Position">[550, -5, 595, 35]</P>
+    <P Name="ZOrder">4539</P>
+    <P Name="Gain">f/(pi)</P>
+  </Block>
+  <Block BlockType="Gain" Name="Gain1" SID="12">
+    <P Name="Position">[710, 37, 760, 83]</P>
+    <P Name="ZOrder">1125</P>
+    <P Name="BlockMirror">on</P>
+  </Block>
+  <Block BlockType="Logic" Name="Logical&#xA;Operator" SID="13">
+    <PortCounts in="1" out="1"/>
+    <P Name="Position">[974, -285, 1006, -255]</P>
+    <P Name="ZOrder">1112</P>
+    <P Name="BlockRotation">270</P>
+    <P Name="BlockMirror">on</P>
+    <P Name="ForegroundColor">[0.066667, 0.611765, 0.039216]</P>
+    <P Name="NameLocation">left</P>
+    <P Name="ShowName">off</P>
+    <P Name="Operator">NOT</P>
+    <P Name="AllPortsSameDT">off</P>
+    <P Name="OutDataTypeStr">boolean</P>
+  </Block>
+  <Block BlockType="Logic" Name="Logical&#xA;Operator1" SID="14">
+    <PortCounts in="1" out="1"/>
+    <P Name="Position">[1134, -285, 1166, -255]</P>
+    <P Name="ZOrder">1111</P>
+    <P Name="BlockRotation">270</P>
+    <P Name="BlockMirror">on</P>
+    <P Name="ForegroundColor">[0.066667, 0.611765, 0.039216]</P>
+    <P Name="NameLocation">left</P>
+    <P Name="ShowName">off</P>
+    <P Name="Operator">NOT</P>
+    <P Name="AllPortsSameDT">off</P>
+    <P Name="OutDataTypeStr">boolean</P>
+  </Block>
+  <Block BlockType="Logic" Name="Logical&#xA;Operator2" SID="15">
+    <PortCounts in="1" out="1"/>
+    <P Name="Position">[1314, -285, 1346, -255]</P>
+    <P Name="ZOrder">1110</P>
+    <P Name="BlockRotation">270</P>
+    <P Name="BlockMirror">on</P>
+    <P Name="ForegroundColor">[0.066667, 0.611765, 0.039216]</P>
+    <P Name="NameLocation">left</P>
+    <P Name="ShowName">off</P>
+    <P Name="Operator">NOT</P>
+    <P Name="AllPortsSameDT">off</P>
+    <P Name="OutDataTypeStr">boolean</P>
+  </Block>
+  <Block BlockType="Logic" Name="Logical&#xA;Operator3" SID="137">
+    <PortCounts in="1" out="1"/>
+    <P Name="Position">[879, -990, 911, -960]</P>
+    <P Name="ZOrder">4518</P>
+    <P Name="BlockRotation">270</P>
+    <P Name="BlockMirror">on</P>
+    <P Name="ForegroundColor">[0.066667, 0.611765, 0.039216]</P>
+    <P Name="NameLocation">left</P>
+    <P Name="ShowName">off</P>
+    <P Name="Operator">NOT</P>
+    <P Name="AllPortsSameDT">off</P>
+    <P Name="OutDataTypeStr">boolean</P>
+  </Block>
+  <Block BlockType="Logic" Name="Logical&#xA;Operator4" SID="138">
+    <PortCounts in="1" out="1"/>
+    <P Name="Position">[1039, -990, 1071, -960]</P>
+    <P Name="ZOrder">4517</P>
+    <P Name="BlockRotation">270</P>
+    <P Name="BlockMirror">on</P>
+    <P Name="ForegroundColor">[0.066667, 0.611765, 0.039216]</P>
+    <P Name="NameLocation">left</P>
+    <P Name="ShowName">off</P>
+    <P Name="Operator">NOT</P>
+    <P Name="AllPortsSameDT">off</P>
+    <P Name="OutDataTypeStr">boolean</P>
+  </Block>
+  <Block BlockType="Logic" Name="Logical&#xA;Operator5" SID="139">
+    <PortCounts in="1" out="1"/>
+    <P Name="Position">[1219, -990, 1251, -960]</P>
+    <P Name="ZOrder">4516</P>
+    <P Name="BlockRotation">270</P>
+    <P Name="BlockMirror">on</P>
+    <P Name="ForegroundColor">[0.066667, 0.611765, 0.039216]</P>
+    <P Name="NameLocation">left</P>
+    <P Name="ShowName">off</P>
+    <P Name="Operator">NOT</P>
+    <P Name="AllPortsSameDT">off</P>
+    <P Name="OutDataTypeStr">boolean</P>
+  </Block>
+  <Block BlockType="SubSystem" Name="Modulator3" SID="16">
+    <PortCounts in="1" out="3"/>
+    <P Name="Position">[1505, -186, 1555, -104]</P>
+    <P Name="ZOrder">1109</P>
+    <P Name="ForegroundColor">green</P>
+    <System Ref="system_16"/>
+  </Block>
+  <Block BlockType="Mux" Name="Mux1" SID="140">
+    <PortCounts in="3" out="1"/>
+    <P Name="Position">[1845, -1221, 1850, -1189]</P>
+    <P Name="ZOrder">4515</P>
+    <P Name="ShowName">off</P>
+    <P Name="Inputs">3</P>
+    <P Name="DisplayOption">bar</P>
+  </Block>
+  <Block BlockType="Mux" Name="Mux2" SID="35">
+    <PortCounts in="3" out="1"/>
+    <P Name="Position">[1940, -516, 1945, -484]</P>
+    <P Name="ZOrder">1108</P>
+    <P Name="ShowName">off</P>
+    <P Name="Inputs">3</P>
+    <P Name="DisplayOption">bar</P>
+  </Block>
+  <Block BlockType="Mux" Name="Mux4" SID="36">
+    <PortCounts in="2" out="1"/>
+    <P Name="Position">[2065, -444, 2070, -411]</P>
+    <P Name="ZOrder">1107</P>
+    <P Name="ShowName">off</P>
+    <P Name="Inputs">2</P>
+    <P Name="DisplayOption">bar</P>
+  </Block>
+  <Block BlockType="Reference" Name="RMS2" SID="141">
+    <PortCounts in="1" out="1"/>
+    <P Name="Position">[1875, -833, 1950, -797]</P>
+    <P Name="ZOrder">4532</P>
+    <P Name="LibraryVersion">14.0</P>
+    <P Name="UserDataPersistent">on</P>
+    <P Name="UserData" Ref="bdmxdata:UserData_141"/>
+    <P Name="SourceBlock">dspstat3/RMS</P>
+    <P Name="SourceType">RMS</P>
+    <InstanceData>
+      <P Name="SFcnIsStateOwnerBlock">off</P>
+      <P Name="MultithreadedSim">auto</P>
+      <P Name="run">off</P>
+      <P Name="directionMode">Each column</P>
+      <P Name="dimension">1</P>
+      <P Name="InputProcessing">Columns as channels (frame based)</P>
+      <P Name="reset_popup">None</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Reference" Name="RMS3" SID="142">
+    <PortCounts in="1" out="1"/>
+    <P Name="Position">[1520, -783, 1595, -747]</P>
+    <P Name="ZOrder">4533</P>
+    <P Name="LibraryVersion">14.0</P>
+    <P Name="UserDataPersistent">on</P>
+    <P Name="UserData" Ref="bdmxdata:UserData_142"/>
+    <P Name="SourceBlock">dspstat3/RMS</P>
+    <P Name="SourceType">RMS</P>
+    <InstanceData>
+      <P Name="SFcnIsStateOwnerBlock">off</P>
+      <P Name="MultithreadedSim">auto</P>
+      <P Name="run">off</P>
+      <P Name="directionMode">Each column</P>
+      <P Name="dimension">1</P>
+      <P Name="InputProcessing">Columns as channels (frame based)</P>
+      <P Name="reset_popup">None</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Saturate" Name="Saturation" SID="181">
+    <P Name="Position">[305, -95, 335, -65]</P>
+    <P Name="ZOrder">4540</P>
+  </Block>
+  <Block BlockType="Scope" Name="Scope2" SID="78">
+    <PortCounts in="4"/>
+    <P Name="Position">[2125, -511, 2180, -414]</P>
+    <P Name="ZOrder">4504</P>
+    <P Name="GraphicalSettings">{&quot;Style&quot;:{&quot;BackgroundColor&quot;:[0.12941176470588237,0.12941176470588237,0.12941176470588237],&quot;AxesColor&quot;:[0.07058823529411765,0.07058823529411765,0.07058823529411765],&quot;LabelsColor&quot;:[0.8509803921568627,0.8509803921568627,0.8509803921568627],&quot;PreserveColors&quot;:false,&quot;Visible&quot;:[true,true,true,true,true,true,true],&quot;LineStyle&quot;:[&quot;-&quot;,&quot;-&quot;,&quot;-&quot;,&quot;-&quot;,&quot;-&quot;,&quot;-&quot;,&quot;-&quot;],&quot;LineWidth&quot;:[1.5,1.5,1.5,1.5,1.5,1.5,1.5],&quot;BarWidth&quot;:[0.9,0.9,0.9,0.9,0.9,0.9,0.9],&quot;LineColor&quot;:[[1,0.9098039215686274,0.39215686274509803],[0.14901960784313725,0.5490196078431373,0.8666666666666667],[0.9607843137254902,0.4666666666666667,0.1607843137254902],[0.28627450980392155,0.8588235294117647,0.25098039215686274],[0.7529411764705882,0.3607843137254902,0.984313725490196],[0.4235294117647059,0.9568627450980393,1],[0.9490196078431372,0.403921568627451,0.7725490196078432]],&quot;LineFaceAlpha&quot;:[1,1,1,1,1,1,1],&quot;LineEdgeAlpha&quot;:[1,1,1,1,1,1,1],&quot;Marker&quot;:[&quot;none&quot;,&quot;none&quot;,&quot;none&quot;,&quot;none&quot;,&quot;none&quot;,&quot;none&quot;,&quot;none&quot;],&quot;FontSize&quot;:8.5,&quot;ChannelNames&quot;:&quot;&quot;,&quot;DefaultLegendLabel&quot;:[&quot;Channel 1&quot;],&quot;PlotType&quot;:&quot;Auto&quot;,&quot;NumLinesForDisplays&quot;:[-3],&quot;OffsetView&quot;:true,&quot;LineLabels&quot;:[&quot;Channel 1&quot;,&quot;Channel 2&quot;,&quot;Channel 3&quot;,&quot;Channel 4&quot;,&quot;Channel 5&quot;,&quot;Channel 6&quot;,&quot;Channel 7&quot;],&quot;MinimizeControls&quot;:false,&quot;LineCache&quot;:null,&quot;SerializedNumLines&quot;:[]},&quot;MeasurementChannel&quot;:0,&quot;AxesScalingProperties&quot;:{&quot;AxesScaling&quot;:&quot;Manual&quot;,&quot;ExpandOnly&quot;:true,&quot;AxesScalingNumUpdates&quot;:10,&quot;ScaleAxesLimitsAtStop&quot;:true,&quot;YAxisDataRange&quot;:80,&quot;AlignYAxis&quot;:&quot;Center&quot;,&quot;AutoScaleXAxisLimits&quot;:false,&quot;XAxisDataRange&quot;:100,&quot;AlignXAxis&quot;:&quot;Center&quot;},&quot;DisplayProperties&quot;:{&quot;DisplayLayoutDimensions&quot;:[1,1],&quot;DisplayPropertyDefaults&quot;:{&quot;MaxYLimMag&quot;:10,&quot;MaxYLimReal&quot;:10,&quot;MinYLimMag&quot;:0,&quot;MinYLimReal&quot;:-10,&quot;PlotAsMagnitudePhase&quot;:false,&quot;ShowGrid&quot;:true,&quot;ShowLegend&quot;:false,&quot;Title&quot;:&quot;%&lt;SignalLabel&gt;&quot;,&quot;YLabel&quot;:&quot;&quot;},&quot;DisplayContentCache&quot;:{&quot;Title&quot;:&quot;&quot;,&quot;LinePropertiesCache&quot;:{},&quot;UserDefinedChannelNames&quot;:{},&quot;PlotMagPhase&quot;:0},&quot;SerializedDisplays&quot;:[{&quot;Title&quot;:&quot;%&lt;SignalLabel&gt;&quot;,&quot;LinePropertiesCache&quot;:{},&quot;UserDefinedChannelNames&quot;:{},&quot;PlotMagPhase&quot;:0,&quot;MaxYLimMag&quot;:10,&quot;MaxYLimReal&quot;:10,&quot;MinYLimMag&quot;:0,&quot;MinYLimReal&quot;:-10,&quot;PlotAsMagnitudePhase&quot;:false,&quot;ShowGrid&quot;:true,&quot;ShowLegend&quot;:false,&quot;YLabel&quot;:&quot;&quot;,&quot;NumLines&quot;:-3,&quot;ShowContent&quot;:1,&quot;Placement&quot;:0}],&quot;ColorOrder&quot;:[&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;]}}</P>
+    <P Name="WindowPosition">[-1169.000000,181.000000,560.000000,420.000000,]</P>
+    <P Name="ScopeFrameLocation">window</P>
+    <P Name="WasSavedAsWebScope">on</P>
+    <P Name="Floating">off</P>
+    <P Name="NumInputPorts">4</P>
+    <P Name="DataLoggingVariableName">ScopeData3</P>
+  </Block>
+  <Block BlockType="Scope" Name="Scope3" SID="143">
+    <PortCounts in="1"/>
+    <P Name="Position">[2085, -831, 2115, -799]</P>
+    <P Name="ZOrder">4529</P>
+    <P Name="GraphicalSettings">{&quot;GraphicalSettings&quot;:{&quot;LegacySettings&quot;:true,&quot;Style&quot;:{&quot;Style&quot;:{&quot;PlotType&quot;:&quot;Auto&quot;}}}}</P>
+    <P Name="WasSavedAsWebScope">on</P>
+    <P Name="Floating">off</P>
+    <P Name="NumInputPorts">1</P>
+    <P Name="DataLoggingVariableName">ScopeData2</P>
+  </Block>
+  <Block BlockType="Scope" Name="Scope4" SID="144">
+    <PortCounts in="1"/>
+    <P Name="Position">[1705, -781, 1735, -749]</P>
+    <P Name="ZOrder">4530</P>
+    <P Name="GraphicalSettings">{&quot;GraphicalSettings&quot;:{&quot;LegacySettings&quot;:true,&quot;Style&quot;:{&quot;Style&quot;:{&quot;PlotType&quot;:&quot;Auto&quot;}}}}</P>
+    <P Name="WasSavedAsWebScope">on</P>
+    <P Name="Floating">off</P>
+    <P Name="NumInputPorts">1</P>
+    <P Name="DataLoggingVariableName">ScopeData7</P>
+  </Block>
+  <Block BlockType="Scope" Name="Scope5" SID="145">
+    <PortCounts in="3"/>
+    <P Name="Position">[1915, -1253, 1970, -1157]</P>
+    <P Name="ZOrder">4538</P>
+    <P Name="GraphicalSettings">{&quot;Style&quot;:{&quot;BackgroundColor&quot;:[0.12941176470588237,0.12941176470588237,0.12941176470588237],&quot;AxesColor&quot;:[0.07058823529411765,0.07058823529411765,0.07058823529411765],&quot;LabelsColor&quot;:[0.8509803921568627,0.8509803921568627,0.8509803921568627],&quot;PreserveColors&quot;:false,&quot;Visible&quot;:[true,true,true,true,true,true,true],&quot;LineStyle&quot;:[&quot;-&quot;,&quot;-&quot;,&quot;-&quot;,&quot;-&quot;,&quot;-&quot;,&quot;-&quot;,&quot;-&quot;],&quot;LineWidth&quot;:[1.5,1.5,1.5,1.5,1.5,1.5,1.5],&quot;BarWidth&quot;:[0.9,0.9,0.9,0.9,0.9,0.9,0.9],&quot;LineColor&quot;:[[1,0.9098039215686274,0.39215686274509803],[0.14901960784313725,0.5490196078431373,0.8666666666666667],[0.9607843137254902,0.4666666666666667,0.1607843137254902],[0.28627450980392155,0.8588235294117647,0.25098039215686274],[0.7529411764705882,0.3607843137254902,0.984313725490196],[0.4235294117647059,0.9568627450980393,1],[0.9490196078431372,0.403921568627451,0.7725490196078432]],&quot;LineFaceAlpha&quot;:[1,1,1,1,1,1,1],&quot;LineEdgeAlpha&quot;:[1,1,1,1,1,1,1],&quot;Marker&quot;:[&quot;none&quot;,&quot;none&quot;,&quot;none&quot;,&quot;none&quot;,&quot;none&quot;,&quot;none&quot;,&quot;none&quot;],&quot;FontSize&quot;:8.5,&quot;ChannelNames&quot;:&quot;&quot;,&quot;DefaultLegendLabel&quot;:[&quot;Channel 1&quot;],&quot;PlotType&quot;:&quot;Auto&quot;,&quot;NumLinesForDisplays&quot;:[-1],&quot;OffsetView&quot;:true,&quot;LineLabels&quot;:[&quot;Channel 1&quot;,&quot;Channel 2&quot;,&quot;Channel 3&quot;,&quot;Channel 4&quot;,&quot;Channel 5&quot;,&quot;Channel 6&quot;,&quot;Channel 7&quot;],&quot;MinimizeControls&quot;:false,&quot;LineCache&quot;:null,&quot;SerializedNumLines&quot;:[]},&quot;MeasurementChannel&quot;:0,&quot;AxesScalingProperties&quot;:{&quot;AxesScaling&quot;:&quot;Manual&quot;,&quot;ExpandOnly&quot;:true,&quot;AxesScalingNumUpdates&quot;:10,&quot;ScaleAxesLimitsAtStop&quot;:true,&quot;YAxisDataRange&quot;:80,&quot;AlignYAxis&quot;:&quot;Center&quot;,&quot;AutoScaleXAxisLimits&quot;:false,&quot;XAxisDataRange&quot;:100,&quot;AlignXAxis&quot;:&quot;Center&quot;},&quot;DisplayProperties&quot;:{&quot;DisplayLayoutDimensions&quot;:[1,1],&quot;DisplayPropertyDefaults&quot;:{&quot;MaxYLimMag&quot;:10,&quot;MaxYLimReal&quot;:10,&quot;MinYLimMag&quot;:0,&quot;MinYLimReal&quot;:-10,&quot;PlotAsMagnitudePhase&quot;:false,&quot;ShowGrid&quot;:true,&quot;ShowLegend&quot;:false,&quot;Title&quot;:&quot;%&lt;SignalLabel&gt;&quot;,&quot;YLabel&quot;:&quot;&quot;},&quot;DisplayContentCache&quot;:{&quot;Title&quot;:&quot;&quot;,&quot;LinePropertiesCache&quot;:{},&quot;UserDefinedChannelNames&quot;:{},&quot;PlotMagPhase&quot;:0},&quot;SerializedDisplays&quot;:[{&quot;Title&quot;:&quot;%&lt;SignalLabel&gt;&quot;,&quot;LinePropertiesCache&quot;:{},&quot;UserDefinedChannelNames&quot;:{},&quot;PlotMagPhase&quot;:0,&quot;MaxYLimMag&quot;:10,&quot;MaxYLimReal&quot;:10,&quot;MinYLimMag&quot;:0,&quot;MinYLimReal&quot;:-10,&quot;PlotAsMagnitudePhase&quot;:false,&quot;ShowGrid&quot;:true,&quot;ShowLegend&quot;:false,&quot;YLabel&quot;:&quot;&quot;,&quot;NumLines&quot;:-1,&quot;ShowContent&quot;:1,&quot;Placement&quot;:0}],&quot;ColorOrder&quot;:[&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;,&quot;auto&quot;]}}</P>
+    <P Name="WindowPosition">[-1169.000000,181.000000,560.000000,420.000000,]</P>
+    <P Name="ScopeFrameLocation">window</P>
+    <P Name="WasSavedAsWebScope">on</P>
+    <P Name="Floating">off</P>
+    <P Name="NumInputPorts">3</P>
+    <P Name="DataLoggingVariableName">ScopeData8</P>
+  </Block>
+  <Block BlockType="Scope" Name="Scope6" SID="182">
+    <PortCounts in="1"/>
+    <P Name="Position">[1830, -286, 1860, -254]</P>
+    <P Name="ZOrder">4541</P>
+    <P Name="GraphicalSettings">{&quot;GraphicalSettings&quot;:{&quot;LegacySettings&quot;:true,&quot;Style&quot;:{&quot;Style&quot;:{&quot;PlotType&quot;:&quot;Auto&quot;}}}}</P>
+    <P Name="WasSavedAsWebScope">on</P>
+    <P Name="Floating">off</P>
+    <P Name="NumInputPorts">1</P>
+    <P Name="DataLoggingVariableName">ScopeData9</P>
+  </Block>
+  <Block BlockType="SubSystem" Name="Signal Builder" SID="37">
+    <P Name="Tag">STV Subsys</P>
+    <PortCounts out="1"/>
+    <P Name="Position">[-330, -470, -245, -430]</P>
+    <P Name="ZOrder">1127</P>
+    <P Name="CopyFcn">sigbuilder_block(&apos;copy&apos;);</P>
+    <P Name="DeleteFcn">sigbuilder_block(&apos;delete&apos;);</P>
+    <P Name="LoadFcn">sigbuilder_block(&apos;load&apos;);</P>
+    <P Name="ModelCloseFcn">sigbuilder_block(&apos;modelClose&apos;);</P>
+    <P Name="PreSaveFcn">sigbuilder_block(&apos;preSave&apos;);</P>
+    <P Name="StartFcn">sigbuilder_block(&apos;start&apos;);</P>
+    <P Name="PauseFcn">sigbuilder_block(&apos;pause&apos;);</P>
+    <P Name="ContinueFcn">sigbuilder_block(&apos;continue&apos;);</P>
+    <P Name="StopFcn">sigbuilder_block(&apos;stop&apos;);</P>
+    <P Name="NameChangeFcn">sigbuilder_block(&apos;namechange&apos;);</P>
+    <P Name="ClipboardFcn">sigbuilder_block(&apos;clipboard&apos;);</P>
+    <P Name="OpenFcn">sigbuilder_block(&apos;open&apos;,[6 28.5 948 717.75 ]);</P>
+    <P Name="CloseFcn">sigbuilder_block(&apos;close&apos;);</P>
+    <P Name="MaskHideContents">on</P>
+    <P Name="ContentPreviewEnabled">on</P>
+    <Mask SelfModifiable="on">
+      <Type>Sigbuilder block</Type>
+      <Display IconOpaque="transparent" IconRotate="port">plot(0, 0, 100, 100,[2, 2, 32, 32, 2], [68, 8, 8, 68, 68],[32, 2], [38, 38], [32, 19, 2],[53, 60, 44], [32, 17, 17, 2],[16, 16, 31, 31]);txt = getActiveGroup(gcbh);text(2, 100, txt,&apos;verticalAlignment&apos;, &apos;top&apos;);</Display>
+      <Description>Simulink:masks:SigbuilderBlock_MD</Description>
+      <Initialization>if ~strcmp(get_param(bdroot(gcbh),&apos;SimulationStatus&apos;),&apos;stopped&apos;) tuvar = sigbuilder_block(&apos;maskInit&apos;); end</Initialization>
+      <Capabilities>slmaskedcaps(gcbh)</Capabilities>
+      <MaskParameter Name="tuvar" Type="edit" Visible="off">
+        <Value>[0:10]</Value>
+      </MaskParameter>
+    </Mask>
+    <System Ref="system_37"/>
+  </Block>
+  <Block BlockType="Step" Name="Step1" SID="38">
+    <P Name="Position">[1900, -470, 1930, -440]</P>
+    <P Name="ZOrder">1106</P>
+    <P Name="BlockMirror">on</P>
+    <P Name="Time">0.35</P>
+    <P Name="After">4000/150</P>
+    <P Name="SampleTime">0</P>
+  </Block>
+  <Block BlockType="Step" Name="Step2" SID="146">
+    <P Name="Position">[445, -775, 475, -745]</P>
+    <P Name="ZOrder">4535</P>
+    <P Name="SampleTime">0</P>
+  </Block>
+  <Block BlockType="SubSystem" Name="Subsystem" SID="72">
+    <PortCounts in="2" out="3"/>
+    <P Name="Position">[820, -100, 930, -18]</P>
+    <P Name="ZOrder">4502</P>
+    <P Name="LibrarySourceProduct" Ref="bdmxdata:LibrarySourceProduct_72"/>
+    <P Name="ContentPreviewEnabled">on</P>
+    <System Ref="system_72"/>
+  </Block>
+  <Block BlockType="SubSystem" Name="Subsystem1" SID="147">
+    <PortCounts in="2" out="3"/>
+    <P Name="Position">[545, -821, 655, -739]</P>
+    <P Name="ZOrder">4537</P>
+    <P Name="LibrarySourceProduct" Ref="bdmxdata:LibrarySourceProduct_147"/>
+    <P Name="ContentPreviewEnabled">on</P>
+    <System Ref="system_147"/>
+  </Block>
+  <Block BlockType="Reference" Name="T1,D1" SID="39">
+    <PortCounts in="1" lconn="1" rconn="1"/>
+    <P Name="Position">[1150, -455, 1210, -415]</P>
+    <P Name="ZOrder">1105</P>
+    <P Name="BlockRotation">270</P>
+    <P Name="BlockMirror">on</P>
+    <P Name="ForegroundColor">[0.066667, 0.611765, 0.039216]</P>
+    <P Name="NameLocation">right</P>
+    <P Name="LibraryVersion">10.0</P>
+    <P Name="FontName">Verdana</P>
+    <P Name="FontSize">11</P>
+    <P Name="SourceBlock">spsIGBTDiodeLib/IGBT//Diode</P>
+    <P Name="SourceType">IGBT/Diode</P>
+    <InstanceData>
+      <P Name="RTWMemSecFuncInitTerm">Inherit from model</P>
+      <P Name="RTWMemSecFuncExecute">Inherit from model</P>
+      <P Name="RTWMemSecDataConstants">Inherit from model</P>
+      <P Name="RTWMemSecDataInternal">Inherit from model</P>
+      <P Name="RTWMemSecDataParameters">Inherit from model</P>
+      <P Name="ContentPreviewEnabled">off</P>
+      <P Name="Ron">1e-3</P>
+      <P Name="Rs">1e5</P>
+      <P Name="Cs">inf</P>
+      <P Name="Measurements">off</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Reference" Name="T1,D2" SID="40">
+    <PortCounts in="1" lconn="1" rconn="1"/>
+    <P Name="Position">[990, -455, 1050, -415]</P>
+    <P Name="ZOrder">1104</P>
+    <P Name="BlockRotation">270</P>
+    <P Name="BlockMirror">on</P>
+    <P Name="ForegroundColor">[0.066667, 0.611765, 0.039216]</P>
+    <P Name="NameLocation">right</P>
+    <P Name="LibraryVersion">10.0</P>
+    <P Name="FontName">Verdana</P>
+    <P Name="FontSize">11</P>
+    <P Name="SourceBlock">spsIGBTDiodeLib/IGBT//Diode</P>
+    <P Name="SourceType">IGBT/Diode</P>
+    <InstanceData>
+      <P Name="RTWMemSecFuncInitTerm">Inherit from model</P>
+      <P Name="RTWMemSecFuncExecute">Inherit from model</P>
+      <P Name="RTWMemSecDataConstants">Inherit from model</P>
+      <P Name="RTWMemSecDataInternal">Inherit from model</P>
+      <P Name="RTWMemSecDataParameters">Inherit from model</P>
+      <P Name="ContentPreviewEnabled">off</P>
+      <P Name="Ron">1e-3</P>
+      <P Name="Rs">1e5</P>
+      <P Name="Cs">inf</P>
+      <P Name="Measurements">off</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Reference" Name="T1,D3" SID="41">
+    <PortCounts in="1" lconn="1" rconn="1"/>
+    <P Name="Position">[1330, -455, 1390, -415]</P>
+    <P Name="ZOrder">1103</P>
+    <P Name="BlockRotation">270</P>
+    <P Name="BlockMirror">on</P>
+    <P Name="ForegroundColor">[0.066667, 0.611765, 0.039216]</P>
+    <P Name="NameLocation">right</P>
+    <P Name="LibraryVersion">10.0</P>
+    <P Name="FontName">Verdana</P>
+    <P Name="FontSize">11</P>
+    <P Name="SourceBlock">spsIGBTDiodeLib/IGBT//Diode</P>
+    <P Name="SourceType">IGBT/Diode</P>
+    <InstanceData>
+      <P Name="RTWMemSecFuncInitTerm">Inherit from model</P>
+      <P Name="RTWMemSecFuncExecute">Inherit from model</P>
+      <P Name="RTWMemSecDataConstants">Inherit from model</P>
+      <P Name="RTWMemSecDataInternal">Inherit from model</P>
+      <P Name="RTWMemSecDataParameters">Inherit from model</P>
+      <P Name="ContentPreviewEnabled">off</P>
+      <P Name="Ron">1e-3</P>
+      <P Name="Rs">1e5</P>
+      <P Name="Cs">inf</P>
+      <P Name="Measurements">off</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Reference" Name="T1,D4" SID="167">
+    <PortCounts in="1" lconn="1" rconn="1"/>
+    <P Name="Position">[1055, -1160, 1115, -1120]</P>
+    <P Name="ZOrder">4514</P>
+    <P Name="BlockRotation">270</P>
+    <P Name="BlockMirror">on</P>
+    <P Name="ForegroundColor">[0.066667, 0.611765, 0.039216]</P>
+    <P Name="NameLocation">right</P>
+    <P Name="LibraryVersion">10.0</P>
+    <P Name="FontName">Verdana</P>
+    <P Name="FontSize">11</P>
+    <P Name="SourceBlock">spsIGBTDiodeLib/IGBT//Diode</P>
+    <P Name="SourceType">IGBT/Diode</P>
+    <InstanceData>
+      <P Name="RTWMemSecFuncInitTerm">Inherit from model</P>
+      <P Name="RTWMemSecFuncExecute">Inherit from model</P>
+      <P Name="RTWMemSecDataConstants">Inherit from model</P>
+      <P Name="RTWMemSecDataInternal">Inherit from model</P>
+      <P Name="RTWMemSecDataParameters">Inherit from model</P>
+      <P Name="ContentPreviewEnabled">off</P>
+      <P Name="Ron">1e-3</P>
+      <P Name="Rs">1e5</P>
+      <P Name="Cs">inf</P>
+      <P Name="Measurements">off</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Reference" Name="T1,D5" SID="168">
+    <PortCounts in="1" lconn="1" rconn="1"/>
+    <P Name="Position">[895, -1160, 955, -1120]</P>
+    <P Name="ZOrder">4513</P>
+    <P Name="BlockRotation">270</P>
+    <P Name="BlockMirror">on</P>
+    <P Name="ForegroundColor">[0.066667, 0.611765, 0.039216]</P>
+    <P Name="NameLocation">right</P>
+    <P Name="LibraryVersion">10.0</P>
+    <P Name="FontName">Verdana</P>
+    <P Name="FontSize">11</P>
+    <P Name="SourceBlock">spsIGBTDiodeLib/IGBT//Diode</P>
+    <P Name="SourceType">IGBT/Diode</P>
+    <InstanceData>
+      <P Name="RTWMemSecFuncInitTerm">Inherit from model</P>
+      <P Name="RTWMemSecFuncExecute">Inherit from model</P>
+      <P Name="RTWMemSecDataConstants">Inherit from model</P>
+      <P Name="RTWMemSecDataInternal">Inherit from model</P>
+      <P Name="RTWMemSecDataParameters">Inherit from model</P>
+      <P Name="ContentPreviewEnabled">off</P>
+      <P Name="Ron">1e-3</P>
+      <P Name="Rs">1e5</P>
+      <P Name="Cs">inf</P>
+      <P Name="Measurements">off</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Reference" Name="T1,D6" SID="169">
+    <PortCounts in="1" lconn="1" rconn="1"/>
+    <P Name="Position">[1235, -1160, 1295, -1120]</P>
+    <P Name="ZOrder">4512</P>
+    <P Name="BlockRotation">270</P>
+    <P Name="BlockMirror">on</P>
+    <P Name="ForegroundColor">[0.066667, 0.611765, 0.039216]</P>
+    <P Name="NameLocation">right</P>
+    <P Name="LibraryVersion">10.0</P>
+    <P Name="FontName">Verdana</P>
+    <P Name="FontSize">11</P>
+    <P Name="SourceBlock">spsIGBTDiodeLib/IGBT//Diode</P>
+    <P Name="SourceType">IGBT/Diode</P>
+    <InstanceData>
+      <P Name="RTWMemSecFuncInitTerm">Inherit from model</P>
+      <P Name="RTWMemSecFuncExecute">Inherit from model</P>
+      <P Name="RTWMemSecDataConstants">Inherit from model</P>
+      <P Name="RTWMemSecDataInternal">Inherit from model</P>
+      <P Name="RTWMemSecDataParameters">Inherit from model</P>
+      <P Name="ContentPreviewEnabled">off</P>
+      <P Name="Ron">1e-3</P>
+      <P Name="Rs">1e5</P>
+      <P Name="Cs">inf</P>
+      <P Name="Measurements">off</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Reference" Name="T2,D1" SID="42">
+    <PortCounts in="1" lconn="1" rconn="1"/>
+    <P Name="Position">[975, -225, 1035, -185]</P>
+    <P Name="ZOrder">1102</P>
+    <P Name="BlockRotation">270</P>
+    <P Name="BlockMirror">on</P>
+    <P Name="ForegroundColor">[0.066667, 0.611765, 0.039216]</P>
+    <P Name="NameLocation">right</P>
+    <P Name="LibraryVersion">10.0</P>
+    <P Name="FontName">Verdana</P>
+    <P Name="FontSize">11</P>
+    <P Name="SourceBlock">spsIGBTDiodeLib/IGBT//Diode</P>
+    <P Name="SourceType">IGBT/Diode</P>
+    <InstanceData>
+      <P Name="RTWMemSecFuncInitTerm">Inherit from model</P>
+      <P Name="RTWMemSecFuncExecute">Inherit from model</P>
+      <P Name="RTWMemSecDataConstants">Inherit from model</P>
+      <P Name="RTWMemSecDataInternal">Inherit from model</P>
+      <P Name="RTWMemSecDataParameters">Inherit from model</P>
+      <P Name="ContentPreviewEnabled">off</P>
+      <P Name="Ron">1e-3</P>
+      <P Name="Rs">1e5</P>
+      <P Name="Cs">inf</P>
+      <P Name="Measurements">off</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Reference" Name="T2,D2" SID="43">
+    <PortCounts in="1" lconn="1" rconn="1"/>
+    <P Name="Position">[1135, -225, 1195, -185]</P>
+    <P Name="ZOrder">1101</P>
+    <P Name="BlockRotation">270</P>
+    <P Name="BlockMirror">on</P>
+    <P Name="ForegroundColor">[0.066667, 0.611765, 0.039216]</P>
+    <P Name="NameLocation">right</P>
+    <P Name="LibraryVersion">10.0</P>
+    <P Name="FontName">Verdana</P>
+    <P Name="FontSize">11</P>
+    <P Name="SourceBlock">spsIGBTDiodeLib/IGBT//Diode</P>
+    <P Name="SourceType">IGBT/Diode</P>
+    <InstanceData>
+      <P Name="RTWMemSecFuncInitTerm">Inherit from model</P>
+      <P Name="RTWMemSecFuncExecute">Inherit from model</P>
+      <P Name="RTWMemSecDataConstants">Inherit from model</P>
+      <P Name="RTWMemSecDataInternal">Inherit from model</P>
+      <P Name="RTWMemSecDataParameters">Inherit from model</P>
+      <P Name="ContentPreviewEnabled">off</P>
+      <P Name="Ron">1e-3</P>
+      <P Name="Rs">1e5</P>
+      <P Name="Cs">inf</P>
+      <P Name="Measurements">off</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Reference" Name="T2,D3" SID="44">
+    <PortCounts in="1" lconn="1" rconn="1"/>
+    <P Name="Position">[1315, -225, 1375, -185]</P>
+    <P Name="ZOrder">1100</P>
+    <P Name="BlockRotation">270</P>
+    <P Name="BlockMirror">on</P>
+    <P Name="ForegroundColor">[0.066667, 0.611765, 0.039216]</P>
+    <P Name="NameLocation">right</P>
+    <P Name="LibraryVersion">10.0</P>
+    <P Name="FontName">Verdana</P>
+    <P Name="FontSize">11</P>
+    <P Name="SourceBlock">spsIGBTDiodeLib/IGBT//Diode</P>
+    <P Name="SourceType">IGBT/Diode</P>
+    <InstanceData>
+      <P Name="RTWMemSecFuncInitTerm">Inherit from model</P>
+      <P Name="RTWMemSecFuncExecute">Inherit from model</P>
+      <P Name="RTWMemSecDataConstants">Inherit from model</P>
+      <P Name="RTWMemSecDataInternal">Inherit from model</P>
+      <P Name="RTWMemSecDataParameters">Inherit from model</P>
+      <P Name="ContentPreviewEnabled">off</P>
+      <P Name="Ron">1e-3</P>
+      <P Name="Rs">1e5</P>
+      <P Name="Cs">inf</P>
+      <P Name="Measurements">off</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Reference" Name="T2,D4" SID="170">
+    <PortCounts in="1" lconn="1" rconn="1"/>
+    <P Name="Position">[880, -930, 940, -890]</P>
+    <P Name="ZOrder">4511</P>
+    <P Name="BlockRotation">270</P>
+    <P Name="BlockMirror">on</P>
+    <P Name="ForegroundColor">[0.066667, 0.611765, 0.039216]</P>
+    <P Name="NameLocation">right</P>
+    <P Name="LibraryVersion">10.0</P>
+    <P Name="FontName">Verdana</P>
+    <P Name="FontSize">11</P>
+    <P Name="SourceBlock">spsIGBTDiodeLib/IGBT//Diode</P>
+    <P Name="SourceType">IGBT/Diode</P>
+    <InstanceData>
+      <P Name="RTWMemSecFuncInitTerm">Inherit from model</P>
+      <P Name="RTWMemSecFuncExecute">Inherit from model</P>
+      <P Name="RTWMemSecDataConstants">Inherit from model</P>
+      <P Name="RTWMemSecDataInternal">Inherit from model</P>
+      <P Name="RTWMemSecDataParameters">Inherit from model</P>
+      <P Name="ContentPreviewEnabled">off</P>
+      <P Name="Ron">1e-3</P>
+      <P Name="Rs">1e5</P>
+      <P Name="Cs">inf</P>
+      <P Name="Measurements">off</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Reference" Name="T2,D5" SID="171">
+    <PortCounts in="1" lconn="1" rconn="1"/>
+    <P Name="Position">[1040, -930, 1100, -890]</P>
+    <P Name="ZOrder">4510</P>
+    <P Name="BlockRotation">270</P>
+    <P Name="BlockMirror">on</P>
+    <P Name="ForegroundColor">[0.066667, 0.611765, 0.039216]</P>
+    <P Name="NameLocation">right</P>
+    <P Name="LibraryVersion">10.0</P>
+    <P Name="FontName">Verdana</P>
+    <P Name="FontSize">11</P>
+    <P Name="SourceBlock">spsIGBTDiodeLib/IGBT//Diode</P>
+    <P Name="SourceType">IGBT/Diode</P>
+    <InstanceData>
+      <P Name="RTWMemSecFuncInitTerm">Inherit from model</P>
+      <P Name="RTWMemSecFuncExecute">Inherit from model</P>
+      <P Name="RTWMemSecDataConstants">Inherit from model</P>
+      <P Name="RTWMemSecDataInternal">Inherit from model</P>
+      <P Name="RTWMemSecDataParameters">Inherit from model</P>
+      <P Name="ContentPreviewEnabled">off</P>
+      <P Name="Ron">1e-3</P>
+      <P Name="Rs">1e5</P>
+      <P Name="Cs">inf</P>
+      <P Name="Measurements">off</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Reference" Name="T2,D6" SID="172">
+    <PortCounts in="1" lconn="1" rconn="1"/>
+    <P Name="Position">[1220, -930, 1280, -890]</P>
+    <P Name="ZOrder">4509</P>
+    <P Name="BlockRotation">270</P>
+    <P Name="BlockMirror">on</P>
+    <P Name="ForegroundColor">[0.066667, 0.611765, 0.039216]</P>
+    <P Name="NameLocation">right</P>
+    <P Name="LibraryVersion">10.0</P>
+    <P Name="FontName">Verdana</P>
+    <P Name="FontSize">11</P>
+    <P Name="SourceBlock">spsIGBTDiodeLib/IGBT//Diode</P>
+    <P Name="SourceType">IGBT/Diode</P>
+    <InstanceData>
+      <P Name="RTWMemSecFuncInitTerm">Inherit from model</P>
+      <P Name="RTWMemSecFuncExecute">Inherit from model</P>
+      <P Name="RTWMemSecDataConstants">Inherit from model</P>
+      <P Name="RTWMemSecDataInternal">Inherit from model</P>
+      <P Name="RTWMemSecDataParameters">Inherit from model</P>
+      <P Name="ContentPreviewEnabled">off</P>
+      <P Name="Ron">1e-3</P>
+      <P Name="Rs">1e5</P>
+      <P Name="Cs">inf</P>
+      <P Name="Measurements">off</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Reference" Name="Universal Bridge" SID="45">
+    <PortCounts lconn="3" rconn="2"/>
+    <P Name="Position">[485, -386, 575, -234]</P>
+    <P Name="ZOrder">1099</P>
+    <P Name="ForegroundColor">[0.066667, 0.611765, 0.039216]</P>
+    <P Name="LibraryVersion">10.0</P>
+    <P Name="FontName">Verdana</P>
+    <P Name="FontSize">11</P>
+    <P Name="SourceBlock">spsUniversalBridgeLib/Universal Bridge</P>
+    <P Name="SourceType">Universal Bridge</P>
+    <InstanceData>
+      <P Name="RTWMemSecFuncInitTerm">Inherit from model</P>
+      <P Name="RTWMemSecFuncExecute">Inherit from model</P>
+      <P Name="RTWMemSecDataConstants">Inherit from model</P>
+      <P Name="RTWMemSecDataInternal">Inherit from model</P>
+      <P Name="RTWMemSecDataParameters">Inherit from model</P>
+      <P Name="ContentPreviewEnabled">off</P>
+      <P Name="Arms">3</P>
+      <P Name="SnubberResistance">1e5</P>
+      <P Name="SnubberCapacitance">inf</P>
+      <P Name="Device">Diodes</P>
+      <P Name="Ron">1e-3</P>
+      <P Name="Lon">0</P>
+      <P Name="ForwardVoltages">[  0  0  ]</P>
+      <P Name="ForwardVoltage">0</P>
+      <P Name="GTOparameters">[ 10e-6 , 20e-6 ]</P>
+      <P Name="IGBTparameters">[ 1e-6 , 2e-6 ]</P>
+      <P Name="Measurements">None</P>
+      <P Name="Measurements_2">None</P>
+      <P Name="converterType">Rectifier</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Reference" Name="Universal Bridge1" SID="173">
+    <PortCounts lconn="3" rconn="2"/>
+    <P Name="Position">[390, -1091, 480, -939]</P>
+    <P Name="ZOrder">4508</P>
+    <P Name="ForegroundColor">[0.066667, 0.611765, 0.039216]</P>
+    <P Name="LibraryVersion">10.0</P>
+    <P Name="FontName">Verdana</P>
+    <P Name="FontSize">11</P>
+    <P Name="SourceBlock">spsUniversalBridgeLib/Universal Bridge</P>
+    <P Name="SourceType">Universal Bridge</P>
+    <InstanceData>
+      <P Name="RTWMemSecFuncInitTerm">Inherit from model</P>
+      <P Name="RTWMemSecFuncExecute">Inherit from model</P>
+      <P Name="RTWMemSecDataConstants">Inherit from model</P>
+      <P Name="RTWMemSecDataInternal">Inherit from model</P>
+      <P Name="RTWMemSecDataParameters">Inherit from model</P>
+      <P Name="ContentPreviewEnabled">off</P>
+      <P Name="Arms">3</P>
+      <P Name="SnubberResistance">1e5</P>
+      <P Name="SnubberCapacitance">inf</P>
+      <P Name="Device">Diodes</P>
+      <P Name="Ron">1e-3</P>
+      <P Name="Lon">0</P>
+      <P Name="ForwardVoltages">[  0  0  ]</P>
+      <P Name="ForwardVoltage">0</P>
+      <P Name="GTOparameters">[ 10e-6 , 20e-6 ]</P>
+      <P Name="IGBTparameters">[ 1e-6 , 2e-6 ]</P>
+      <P Name="Measurements">None</P>
+      <P Name="Measurements_2">None</P>
+      <P Name="converterType">Rectifier</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Reference" Name="Voltage &#xA;Measurement1" SID="46">
+    <PortCounts out="1" lconn="2"/>
+    <P Name="Position">[1520, -282, 1545, -258]</P>
+    <P Name="ZOrder">1098</P>
+    <P Name="ForegroundColor">[0.066667, 0.611765, 0.039216]</P>
+    <P Name="ShowName">off</P>
+    <P Name="LibraryVersion">10.0</P>
+    <P Name="FontName">Verdana</P>
+    <P Name="FontSize">11</P>
+    <P Name="SourceBlock">spsVoltageMeasurementLib/Voltage Measurement</P>
+    <P Name="SourceType">Voltage Measurement</P>
+    <InstanceData>
+      <P Name="RTWMemSecFuncInitTerm">Inherit from model</P>
+      <P Name="RTWMemSecFuncExecute">Inherit from model</P>
+      <P Name="RTWMemSecDataConstants">Inherit from model</P>
+      <P Name="RTWMemSecDataInternal">Inherit from model</P>
+      <P Name="RTWMemSecDataParameters">Inherit from model</P>
+      <P Name="ContentPreviewEnabled">off</P>
+      <P Name="PhasorSimulation">off</P>
+      <P Name="OutputType">Complex</P>
+      <P Name="PSBequivalent">0</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Reference" Name="Voltage &#xA;Measurement2" SID="47">
+    <PortCounts out="1" lconn="2"/>
+    <P Name="Position">[735, -322, 760, -298]</P>
+    <P Name="ZOrder">1097</P>
+    <P Name="ForegroundColor">[0.066667, 0.611765, 0.039216]</P>
+    <P Name="ShowName">off</P>
+    <P Name="LibraryVersion">10.0</P>
+    <P Name="FontName">Verdana</P>
+    <P Name="FontSize">11</P>
+    <P Name="SourceBlock">spsVoltageMeasurementLib/Voltage Measurement</P>
+    <P Name="SourceType">Voltage Measurement</P>
+    <InstanceData>
+      <P Name="RTWMemSecFuncInitTerm">Inherit from model</P>
+      <P Name="RTWMemSecFuncExecute">Inherit from model</P>
+      <P Name="RTWMemSecDataConstants">Inherit from model</P>
+      <P Name="RTWMemSecDataInternal">Inherit from model</P>
+      <P Name="RTWMemSecDataParameters">Inherit from model</P>
+      <P Name="ContentPreviewEnabled">off</P>
+      <P Name="PhasorSimulation">off</P>
+      <P Name="OutputType">Complex</P>
+      <P Name="PSBequivalent">0</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Reference" Name="Voltage &#xA;Measurement3" SID="174">
+    <PortCounts out="1" lconn="2"/>
+    <P Name="Position">[1825, -932, 1850, -908]</P>
+    <P Name="ZOrder">4507</P>
+    <P Name="BlockMirror">on</P>
+    <P Name="ForegroundColor">[0.066667, 0.611765, 0.039216]</P>
+    <P Name="ShowName">off</P>
+    <P Name="LibraryVersion">10.0</P>
+    <P Name="FontName">Verdana</P>
+    <P Name="FontSize">11</P>
+    <P Name="SourceBlock">spsVoltageMeasurementLib/Voltage Measurement</P>
+    <P Name="SourceType">Voltage Measurement</P>
+    <InstanceData>
+      <P Name="RTWMemSecFuncInitTerm">Inherit from model</P>
+      <P Name="RTWMemSecFuncExecute">Inherit from model</P>
+      <P Name="RTWMemSecDataConstants">Inherit from model</P>
+      <P Name="RTWMemSecDataInternal">Inherit from model</P>
+      <P Name="RTWMemSecDataParameters">Inherit from model</P>
+      <P Name="ContentPreviewEnabled">off</P>
+      <P Name="PhasorSimulation">off</P>
+      <P Name="OutputType">Complex</P>
+      <P Name="PSBequivalent">0</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Reference" Name="Voltage &#xA;Measurement4" SID="175">
+    <PortCounts out="1" lconn="2"/>
+    <P Name="Position">[640, -1027, 665, -1003]</P>
+    <P Name="ZOrder">4506</P>
+    <P Name="ForegroundColor">[0.066667, 0.611765, 0.039216]</P>
+    <P Name="ShowName">off</P>
+    <P Name="LibraryVersion">10.0</P>
+    <P Name="FontName">Verdana</P>
+    <P Name="FontSize">11</P>
+    <P Name="SourceBlock">spsVoltageMeasurementLib/Voltage Measurement</P>
+    <P Name="SourceType">Voltage Measurement</P>
+    <InstanceData>
+      <P Name="RTWMemSecFuncInitTerm">Inherit from model</P>
+      <P Name="RTWMemSecFuncExecute">Inherit from model</P>
+      <P Name="RTWMemSecDataConstants">Inherit from model</P>
+      <P Name="RTWMemSecDataInternal">Inherit from model</P>
+      <P Name="RTWMemSecDataParameters">Inherit from model</P>
+      <P Name="ContentPreviewEnabled">off</P>
+      <P Name="PhasorSimulation">off</P>
+      <P Name="OutputType">Complex</P>
+      <P Name="PSBequivalent">0</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="ZeroOrderHold" Name="Zero-Order&#xA;Hold2" SID="176">
+    <P Name="Position">[2000, -830, 2035, -800]</P>
+    <P Name="ZOrder">4531</P>
+    <P Name="SampleTime">-1</P>
+  </Block>
+  <Block BlockType="ZeroOrderHold" Name="Zero-Order&#xA;Hold3" SID="177">
+    <P Name="Position">[1630, -780, 1665, -750]</P>
+    <P Name="ZOrder">4534</P>
+    <P Name="SampleTime">-1</P>
+  </Block>
+  <Block BlockType="Step" Name="f1" SID="178">
+    <P Name="Position">[445, -815, 475, -785]</P>
+    <P Name="ZOrder">4536</P>
+    <P Name="Before">1</P>
+    <P Name="After">0</P>
+    <P Name="SampleTime">0</P>
+  </Block>
+  <Block BlockType="Gain" Name="obr/min" SID="49">
+    <P Name="Position">[-220, -473, -165, -427]</P>
+    <P Name="ZOrder">1128</P>
+    <P Name="NameLocation">top</P>
+    <P Name="Gain">1500</P>
+  </Block>
+  <Block BlockType="Gain" Name="obr/min -&gt;rad/s" SID="50">
+    <P Name="Position">[385, -103, 440, -57]</P>
+    <P Name="ZOrder">1113</P>
+    <P Name="NameLocation">top</P>
+    <P Name="Gain">(2*pi)/60</P>
+  </Block>
+  <Block BlockType="Selector" Name="omega" SID="51">
+    <PortCounts in="1" out="1"/>
+    <P Name="Position">[1925, -359, 1965, -321]</P>
+    <P Name="ZOrder">1095</P>
+    <P Name="InputPortWidth">22</P>
+    <P Name="IndexOptions">Index vector (dialog)</P>
+    <P Name="Indices">[20]</P>
+    <P Name="OutputSizes">1</P>
+  </Block>
+  <Block BlockType="Selector" Name="omega1" SID="52">
+    <PortCounts in="1" out="1"/>
+    <P Name="Position">[1925, -419, 1965, -381]</P>
+    <P Name="ZOrder">1126</P>
+    <P Name="InputPortWidth">22</P>
+    <P Name="IndexOptions">Index vector (dialog)</P>
+    <P Name="Indices">[21]</P>
+    <P Name="OutputSizes">1</P>
+  </Block>
+  <Block BlockType="Reference" Name="powergui" SID="53">
+    <PortCounts/>
+    <P Name="Position">[400, -455, 466, -416]</P>
+    <P Name="ZOrder">1094</P>
+    <P Name="Priority">1</P>
+    <P Name="LibraryVersion">13</P>
+    <P Name="FontName">Verdana</P>
+    <P Name="SourceBlock">spspowerguiLib/powergui</P>
+    <P Name="SourceType">PSB option menu block</P>
+    <InstanceData>
+      <P Name="RTWMemSecFuncInitTerm">Inherit from model</P>
+      <P Name="RTWMemSecFuncExecute">Inherit from model</P>
+      <P Name="RTWMemSecDataConstants">Inherit from model</P>
+      <P Name="RTWMemSecDataInternal">Inherit from model</P>
+      <P Name="RTWMemSecDataParameters">Inherit from model</P>
+      <P Name="ContentPreviewEnabled">off</P>
+      <P Name="SimulationMode">Continuous</P>
+      <P Name="SampleTime">50e-6</P>
+      <P Name="frequency">60</P>
+      <P Name="Iterations">50</P>
+      <P Name="frequencyindice">50</P>
+      <P Name="Pbase">100e6</P>
+      <P Name="ErrMax">1e-4</P>
+      <P Name="UnitsV">kV</P>
+      <P Name="UnitsW">MW</P>
+      <P Name="buscounter">0</P>
+      <P Name="FunctionMessages">off</P>
+      <P Name="echomessages">off</P>
+      <P Name="EnableUseOfTLC">off</P>
+      <P Name="CurrentSourceSwitches">on</P>
+      <P Name="DisableSnubberDevices">off</P>
+      <P Name="DisableRonSwitches">off</P>
+      <P Name="DisableVfSwitches">off</P>
+      <P Name="DisplayEquations">off</P>
+      <P Name="AutomaticDiscreteSolvers">off</P>
+      <P Name="SolverType">Tustin/Backward Euler (TBE)</P>
+      <P Name="Interpol">off</P>
+      <P Name="ExternalGateDelay">off</P>
+      <P Name="methode">off</P>
+      <P Name="Ts">0</P>
+      <P Name="x0status">blocks</P>
+      <P Name="SPID">off</P>
+      <P Name="SwTol">0</P>
+      <P Name="HookPort">off</P>
+      <P Name="NonlinearTolerance">1e-4</P>
+      <P Name="nMaxIteration">100</P>
+      <P Name="ContinueOnMaxIteration">off</P>
+      <P Name="RestoreLinks">warning</P>
+      <P Name="ResistiveCurrentMeasurement">off</P>
+      <P Name="Frange">[0:2:500]</P>
+      <P Name="Ylog">off</P>
+      <P Name="Xlog">on</P>
+      <P Name="ShowGrid">off</P>
+      <P Name="save">off</P>
+      <P Name="variable">ZData</P>
+      <P Name="structure">ScopeData6</P>
+      <P Name="ZoomFFT">off</P>
+      <P Name="StartTime">0.1</P>
+      <P Name="cycles">5</P>
+      <P Name="DisplayStyle">1</P>
+      <P Name="fundamental">50</P>
+      <P Name="FreqAxis">on</P>
+      <P Name="MaxFrequency">2500</P>
+      <P Name="frequencyindicesteady">1</P>
+      <P Name="RmsSteady">1</P>
+      <P Name="display">off</P>
+    </InstanceData>
+  </Block>
+  <Block BlockType="Reference" Name="powergui1" SID="179">
+    <PortCounts/>
+    <P Name="Position">[305, -1160, 371, -1121]</P>
+    <P Name="ZOrder">4505</P>
+    <P Name="Priority">1</P>
+    <P Name="LibraryVersion">13</P>
+    <P Name="FontName">Verdana</P>
+    <P Name="SourceBlock">spspowerguiLib/powergui</P>
+    <P Name="SourceType">PSB option menu block</P>
+    <InstanceData>
+      <P Name="RTWMemSecFuncInitTerm">Inherit from model</P>
+      <P Name="RTWMemSecFuncExecute">Inherit from model</P>
+      <P Name="RTWMemSecDataConstants">Inherit from model</P>
+      <P Name="RTWMemSecDataInternal">Inherit from model</P>
+      <P Name="RTWMemSecDataParameters">Inherit from model</P>
+      <P Name="ContentPreviewEnabled">off</P>
+      <P Name="SimulationMode">Continuous</P>
+      <P Name="SampleTime">50e-6</P>
+      <P Name="frequency">60</P>
+      <P Name="Iterations">50</P>
+      <P Name="frequencyindice">50</P>
+      <P Name="Pbase">100e6</P>
+      <P Name="ErrMax">1e-4</P>
+      <P Name="UnitsV">kV</P>
+      <P Name="UnitsW">MW</P>
+      <P Name="buscounter">0</P>
+      <P Name="FunctionMessages">off</P>
+      <P Name="echomessages">off</P>
+      <P Name="EnableUseOfTLC">off</P>
+      <P Name="CurrentSourceSwitches">on</P>
+      <P Name="DisableSnubberDevices">off</P>
+      <P Name="DisableRonSwitches">off</P>
+      <P Name="DisableVfSwitches">off</P>
+      <P Name="DisplayEquations">off</P>
+      <P Name="AutomaticDiscreteSolvers">off</P>
+      <P Name="SolverType">Tustin/Backward Euler (TBE)</P>
+      <P Name="Interpol">off</P>
+      <P Name="ExternalGateDelay">off</P>
+      <P Name="methode">off</P>
+      <P Name="Ts">0</P>
+      <P Name="x0status">blocks</P>
+      <P Name="SPID">off</P>
+      <P Name="SwTol">0</P>
+      <P Name="HookPort">off</P>
+      <P Name="NonlinearTolerance">1e-4</P>
+      <P Name="nMaxIteration">100</P>
+      <P Name="ContinueOnMaxIteration">off</P>
+      <P Name="RestoreLinks">warning</P>
+      <P Name="ResistiveCurrentMeasurement">off</P>
+      <P Name="Frange">[0:2:500]</P>
+      <P Name="Ylog">off</P>
+      <P Name="Xlog">on</P>
+      <P Name="ShowGrid">off</P>
+      <P Name="save">off</P>
+      <P Name="variable">ZData</P>
+      <P Name="structure">ScopeData6</P>
+      <P Name="ZoomFFT">off</P>
+      <P Name="StartTime">0.1</P>
+      <P Name="cycles">5</P>
+      <P Name="DisplayStyle">1</P>
+      <P Name="fundamental">50</P>
+      <P Name="FreqAxis">on</P>
+      <P Name="MaxFrequency">2500</P>
+      <P Name="frequencyindicesteady">1</P>
+      <P Name="RmsSteady">1</P>
+      <P Name="display">off</P>
+    </InstanceData>
+  </Block>
+  <Line LineType="Connection">
+    <P Name="ZOrder">9</P>
+    <P Name="Points">[375, -310; 10, 0]</P>
+    <P Name="Dst">2#lconn:1</P>
+    <Branch ConnectType="SRC_DEST">
+      <P Name="Src">1#lconn:1</P>
+      <P Name="Points">[-10, 0; 0, 50]</P>
+    </Branch>
+    <Branch ConnectType="SRC_SRC">
+      <P Name="Points">[0, 50]</P>
+      <P Name="Dst">3#lconn:1</P>
+    </Branch>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">1</P>
+    <P Name="Src">3#rconn:1</P>
+    <P Name="Dst">45#lconn:3</P>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">2</P>
+    <P Name="Src">45#lconn:2</P>
+    <P Name="Dst">2#rconn:1</P>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">3</P>
+    <P Name="Src">45#lconn:1</P>
+    <P Name="Dst">1#rconn:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">4</P>
+    <P Name="Src">37#out:1</P>
+    <P Name="Dst">49#in:1</P>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">24</P>
+    <P Name="Src">45#rconn:1</P>
+    <P Name="Points">[7, 0; 0, -22; 48, 0]</P>
+    <Branch ConnectType="DEST_DEST">
+      <P Name="Points">[1035, -488; -390, 0; 0, 121]</P>
+      <Branch ConnectType="SRC_DEST">
+        <P Name="Points">[1195, -488; -160, 0]</P>
+        <Branch ConnectType="SRC_DEST">
+          <P Name="Src">39#lconn:1</P>
+          <P Name="Points">[0, -18]</P>
+        </Branch>
+        <Branch ConnectType="SRC_DEST">
+          <P Name="Src">41#lconn:1</P>
+          <P Name="Points">[0, -18; -180, 0]</P>
+        </Branch>
+      </Branch>
+      <Branch ConnectType="SRC_DEST">
+        <P Name="Src">40#lconn:1</P>
+        <P Name="Points">[0, -18]</P>
+      </Branch>
+    </Branch>
+    <Branch ConnectType="DEST_SRC">
+      <P Name="Dst">10#lconn:1</P>
+    </Branch>
+    <Branch ConnectType="DEST_DEST">
+      <P Name="Src">47#lconn:1</P>
+      <P Name="Points">[-26, 0; 0, -52; -49, 0]</P>
+    </Branch>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">26</P>
+    <P Name="Src">45#rconn:2</P>
+    <P Name="Points">[28, 0; 0, 109; 27, 0]</P>
+    <Branch ConnectType="DEST_DEST">
+      <P Name="Points">[711, -161; -66, 0]</P>
+      <Branch ConnectType="SRC_DEST">
+        <P Name="Points">[1005, -161; -294, 0]</P>
+        <Branch ConnectType="SRC_DEST">
+          <P Name="Points">[1165, -161; -160, 0]</P>
+          <Branch ConnectType="SRC_DEST">
+            <P Name="Src">43#rconn:1</P>
+            <P Name="Points">[0, 9]</P>
+          </Branch>
+          <Branch ConnectType="SRC_DEST">
+            <P Name="Src">44#rconn:1</P>
+            <P Name="Points">[0, 9; -180, 0]</P>
+          </Branch>
+        </Branch>
+        <Branch ConnectType="SRC_DEST">
+          <P Name="Src">42#rconn:1</P>
+          <P Name="Points">[0, 9]</P>
+        </Branch>
+      </Branch>
+      <Branch ConnectType="SRC_DEST">
+        <P Name="Src">47#lconn:2</P>
+        <P Name="Points">[-9, 0; 0, 144]</P>
+      </Branch>
+    </Branch>
+    <Branch ConnectType="DEST_SRC">
+      <P Name="Dst">10#rconn:1</P>
+    </Branch>
+  </Line>
+  <Line>
+    <P Name="ZOrder">113</P>
+    <P Name="Src">72#out:1</P>
+    <P Name="Points">[27, 0; 0, -217]</P>
+    <Branch>
+      <P Name="ZOrder">83</P>
+      <P Name="Points">[0, -173; 43, 0]</P>
+      <P Name="Dst">40#in:1</P>
+    </Branch>
+    <Branch>
+      <P Name="ZOrder">38</P>
+      <P Name="Points">[28, 0]</P>
+      <P Name="Dst">13#in:1</P>
+    </Branch>
+  </Line>
+  <Line>
+    <P Name="ZOrder">36</P>
+    <P Name="Src">13#out:1</P>
+    <P Name="Dst">42#in:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">114</P>
+    <P Name="Src">72#out:2</P>
+    <P Name="Points">[187, 0; 0, -244]</P>
+    <Branch>
+      <P Name="ZOrder">81</P>
+      <P Name="Points">[0, -171; 43, 0]</P>
+      <P Name="Dst">39#in:1</P>
+    </Branch>
+    <Branch>
+      <P Name="ZOrder">41</P>
+      <P Name="Points">[28, 0]</P>
+      <P Name="Dst">14#in:1</P>
+    </Branch>
+  </Line>
+  <Line>
+    <P Name="ZOrder">42</P>
+    <P Name="Src">14#out:1</P>
+    <P Name="Dst">43#in:1</P>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">43</P>
+    <P Name="Src">40#rconn:1</P>
+    <P Name="Points">[0, 0]</P>
+    <Branch ConnectType="DEST_DEST">
+      <P Name="Points">[1449, -400; -429, 0]</P>
+      <Branch ConnectType="SRC_DEST">
+        <P Name="Src">46#lconn:1</P>
+        <P Name="Points">[-56, 0; 0, -125]</P>
+      </Branch>
+      <Branch ConnectType="SRC_DEST">
+        <P Name="Src">7#lconn:1</P>
+        <P Name="Points">[-6, 0]</P>
+      </Branch>
+    </Branch>
+    <Branch ConnectType="DEST_SRC">
+      <P Name="Dst">42#lconn:1</P>
+    </Branch>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">44</P>
+    <P Name="Src">39#rconn:1</P>
+    <P Name="Points">[0, 35]</P>
+    <Branch ConnectType="DEST_DEST">
+      <P Name="Points">[1425, -365; -245, 0]</P>
+      <Branch ConnectType="SRC_DEST">
+        <P Name="Src">46#lconn:2</P>
+        <P Name="Points">[-80, 0; 0, -100]</P>
+      </Branch>
+      <Branch ConnectType="SRC_DEST">
+        <P Name="Src">8#lconn:1</P>
+        <P Name="Points">[-115, 0]</P>
+      </Branch>
+    </Branch>
+    <Branch ConnectType="DEST_SRC">
+      <P Name="Dst">43#lconn:1</P>
+    </Branch>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">45</P>
+    <P Name="Src">41#rconn:1</P>
+    <P Name="Points">[0, 75]</P>
+    <Branch ConnectType="DEST_DEST">
+      <P Name="Src">9#lconn:1</P>
+      <P Name="Points">[-240, 0]</P>
+    </Branch>
+    <Branch ConnectType="DEST_SRC">
+      <P Name="Dst">44#lconn:1</P>
+    </Branch>
+  </Line>
+  <Line>
+    <P Name="ZOrder">46</P>
+    <P Name="Src">15#out:1</P>
+    <P Name="Dst">44#in:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">115</P>
+    <P Name="Src">72#out:3</P>
+    <P Name="Points">[360, 0; 0, -268]</P>
+    <Branch>
+      <P Name="ZOrder">80</P>
+      <P Name="Points">[0, -172; 50, 0]</P>
+      <P Name="Dst">41#in:1</P>
+    </Branch>
+    <Branch>
+      <P Name="ZOrder">71</P>
+      <P Name="Points">[35, 0]</P>
+      <P Name="Dst">15#in:1</P>
+    </Branch>
+  </Line>
+  <Line>
+    <P Name="ZOrder">190</P>
+    <P Name="Src">35#out:1</P>
+    <P Name="Dst">78#in:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">116</P>
+    <P Name="Src">7#out:1</P>
+    <P Name="Points">[93, 0; 0, -105]</P>
+    <P Name="Dst">35#in:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">117</P>
+    <P Name="Src">8#out:1</P>
+    <P Name="Points">[42, 0; 0, -130]</P>
+    <P Name="Dst">35#in:2</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">118</P>
+    <P Name="Src">9#out:1</P>
+    <P Name="Points">[5, 0; 0, -160]</P>
+    <P Name="Dst">35#in:3</P>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">110</P>
+    <P Name="Points">[270, -1015; 0, 50; 20, 0]</P>
+    <P Name="Dst">129#lconn:1</P>
+    <Branch ConnectType="SRC_SRC">
+      <P Name="Dst">128#lconn:1</P>
+    </Branch>
+    <Branch ConnectType="SRC_DEST">
+      <P Name="Src">127#lconn:1</P>
+      <P Name="Points">[-20, 0; 0, 50]</P>
+    </Branch>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">113</P>
+    <P Name="Src">169#lconn:1</P>
+    <P Name="Points">[0, -30; -180, 0]</P>
+    <Branch ConnectType="DEST_DEST">
+      <P Name="Src">167#lconn:1</P>
+      <P Name="Points">[0, -30]</P>
+    </Branch>
+    <Branch ConnectType="DEST_SRC">
+      <P Name="Points">[-160, 0]</P>
+      <Branch ConnectType="DEST_DEST">
+        <P Name="Src">168#lconn:1</P>
+        <P Name="Points">[0, -30]</P>
+      </Branch>
+      <Branch ConnectType="DEST_SRC">
+        <P Name="Points">[-319, 0]</P>
+        <Branch ConnectType="DEST_SRC">
+          <P Name="Points">[-71, 0]</P>
+          <Branch ConnectType="DEST_SRC">
+            <P Name="Dst">135#lconn:1</P>
+          </Branch>
+          <Branch ConnectType="DEST_DEST">
+            <P Name="Src">173#rconn:1</P>
+            <P Name="Points">[0, -155; 55, 0]</P>
+          </Branch>
+        </Branch>
+        <Branch ConnectType="DEST_DEST">
+          <P Name="Src">175#lconn:1</P>
+          <P Name="Points">[-4, 0; 0, -185]</P>
+        </Branch>
+      </Branch>
+    </Branch>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">123</P>
+    <P Name="Src">175#lconn:2</P>
+    <P Name="Points">[-19, 0; 0, 144]</P>
+    <Branch ConnectType="DEST_SRC">
+      <P Name="Points">[-56, 0]</P>
+      <Branch ConnectType="DEST_SRC">
+        <P Name="Dst">135#rconn:1</P>
+      </Branch>
+      <Branch ConnectType="DEST_DEST">
+        <P Name="Src">173#rconn:2</P>
+        <P Name="Points">[0, 109; 55, 0]</P>
+      </Branch>
+    </Branch>
+    <Branch ConnectType="DEST_DEST">
+      <P Name="Points">[910, -866; -304, 0]</P>
+      <Branch ConnectType="SRC_DEST">
+        <P Name="Points">[1070, -866; -160, 0]</P>
+        <Branch ConnectType="SRC_DEST">
+          <P Name="Src">171#rconn:1</P>
+          <P Name="Points">[0, 9]</P>
+        </Branch>
+        <Branch ConnectType="SRC_DEST">
+          <P Name="Src">172#rconn:1</P>
+          <P Name="Points">[0, 9; -180, 0]</P>
+        </Branch>
+      </Branch>
+      <Branch ConnectType="SRC_DEST">
+        <P Name="Src">170#rconn:1</P>
+        <P Name="Points">[0, 9]</P>
+      </Branch>
+    </Branch>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">131</P>
+    <P Name="Src">169#rconn:1</P>
+    <P Name="Points">[0, 75]</P>
+    <Branch ConnectType="DEST_DEST">
+      <P Name="Src">132#lconn:1</P>
+      <P Name="Points">[-270, 0]</P>
+    </Branch>
+    <Branch ConnectType="DEST_SRC">
+      <P Name="Dst">172#lconn:1</P>
+    </Branch>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">134</P>
+    <P Name="Src">133#rconn:1</P>
+    <P Name="Points">[0, 35]</P>
+    <Branch ConnectType="DEST_DEST">
+      <P Name="Src">134#rconn:1</P>
+      <P Name="Points">[0, 0]</P>
+    </Branch>
+    <Branch ConnectType="DEST_SRC">
+      <P Name="Points">[0, 40]</P>
+      <Branch ConnectType="DEST_DEST">
+        <P Name="Src">174#lconn:1</P>
+        <P Name="Points">[120, 0; 0, -100]</P>
+      </Branch>
+      <Branch ConnectType="DEST_SRC">
+        <P Name="Dst">136#rconn:1</P>
+      </Branch>
+    </Branch>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">139</P>
+    <P Name="Src">168#rconn:1</P>
+    <P Name="Points">[0, 0]</P>
+    <Branch ConnectType="DEST_SRC">
+      <P Name="Dst">170#lconn:1</P>
+    </Branch>
+    <Branch ConnectType="DEST_DEST">
+      <P Name="Src">130#lconn:1</P>
+      <P Name="Points">[-435, 0]</P>
+    </Branch>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">142</P>
+    <P Name="Src">130#rconn:1</P>
+    <P Name="Points">[470, 0]</P>
+    <Branch ConnectType="DEST_DEST">
+      <P Name="Src">174#lconn:2</P>
+      <P Name="Points">[20, 0; 0, -185]</P>
+    </Branch>
+    <Branch ConnectType="DEST_SRC">
+      <P Name="Dst">133#lconn:1</P>
+    </Branch>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">145</P>
+    <P Name="Src">167#rconn:1</P>
+    <P Name="Points">[0, 35]</P>
+    <Branch ConnectType="DEST_DEST">
+      <P Name="Src">131#lconn:1</P>
+      <P Name="Points">[-360, 0]</P>
+    </Branch>
+    <Branch ConnectType="DEST_SRC">
+      <P Name="Dst">171#lconn:1</P>
+    </Branch>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">130</P>
+    <P Name="Src">132#rconn:1</P>
+    <P Name="Dst">136#lconn:1</P>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">131</P>
+    <P Name="Src">173#lconn:2</P>
+    <P Name="Dst">128#rconn:1</P>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">132</P>
+    <P Name="Src">129#rconn:1</P>
+    <P Name="Dst">173#lconn:3</P>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">133</P>
+    <P Name="Src">173#lconn:1</P>
+    <P Name="Dst">127#rconn:1</P>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">134</P>
+    <P Name="Src">131#rconn:1</P>
+    <P Name="Dst">134#lconn:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">135</P>
+    <P Name="Src">175#out:1</P>
+    <P Name="Points">[92, 0; 0, -220]</P>
+    <P Name="Dst">145#in:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">136</P>
+    <P Name="Src">176#out:1</P>
+    <P Name="Dst">143#in:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">139</P>
+    <P Name="Src">147#out:3</P>
+    <P Name="Points">[525, 0; 0, -253]</P>
+    <Branch>
+      <P Name="ZOrder">138</P>
+      <P Name="Points">[0, -177; 65, 0]</P>
+      <P Name="Dst">169#in:1</P>
+    </Branch>
+    <Branch>
+      <P Name="ZOrder">137</P>
+      <P Name="Points">[50, 0]</P>
+      <P Name="Dst">139#in:1</P>
+    </Branch>
+  </Line>
+  <Line>
+    <P Name="ZOrder">142</P>
+    <P Name="Src">147#out:2</P>
+    <P Name="Points">[358, 0; 0, -229]</P>
+    <Branch>
+      <P Name="ZOrder">141</P>
+      <P Name="Points">[0, -175; 52, 0]</P>
+      <P Name="Dst">167#in:1</P>
+    </Branch>
+    <Branch>
+      <P Name="ZOrder">140</P>
+      <P Name="Points">[37, 0]</P>
+      <P Name="Dst">138#in:1</P>
+    </Branch>
+  </Line>
+  <Line>
+    <P Name="ZOrder">145</P>
+    <P Name="Src">174#out:1</P>
+    <P Name="Points">[-19, 0]</P>
+    <Branch>
+      <P Name="ZOrder">144</P>
+      <P Name="Points">[0, 105]</P>
+      <P Name="Dst">141#in:1</P>
+    </Branch>
+    <Branch>
+      <P Name="ZOrder">143</P>
+      <P Name="Points">[0, -255]</P>
+      <P Name="Dst">145#in:3</P>
+    </Branch>
+  </Line>
+  <Line>
+    <P Name="ZOrder">146</P>
+    <P Name="Src">138#out:1</P>
+    <P Name="Dst">171#in:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">147</P>
+    <P Name="Src">178#out:1</P>
+    <P Name="Dst">147#in:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">148</P>
+    <P Name="Src">132#out:1</P>
+    <P Name="Points">[20, 0; 0, -160]</P>
+    <P Name="Dst">140#in:3</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">149</P>
+    <P Name="Src">146#out:1</P>
+    <P Name="Dst">147#in:2</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">150</P>
+    <P Name="Src">131#out:1</P>
+    <P Name="Points">[84, 0; 0, -130]</P>
+    <P Name="Dst">140#in:2</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">151</P>
+    <P Name="Src">140#out:1</P>
+    <P Name="Dst">145#in:2</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">154</P>
+    <P Name="Src">147#out:1</P>
+    <P Name="Points">[198, 0; 0, -202]</P>
+    <Branch>
+      <P Name="ZOrder">153</P>
+      <P Name="Points">[0, -177; 52, 0]</P>
+      <P Name="Dst">168#in:1</P>
+    </Branch>
+    <Branch>
+      <P Name="ZOrder">152</P>
+      <P Name="Points">[37, 0]</P>
+      <P Name="Dst">137#in:1</P>
+    </Branch>
+  </Line>
+  <Line>
+    <P Name="ZOrder">155</P>
+    <P Name="Src">141#out:1</P>
+    <P Name="Dst">176#in:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">158</P>
+    <P Name="Src">130#out:1</P>
+    <P Name="Points">[4, 0]</P>
+    <Branch>
+      <P Name="ZOrder">157</P>
+      <P Name="Points">[0, 345]</P>
+      <P Name="Dst">142#in:1</P>
+    </Branch>
+    <Branch>
+      <P Name="ZOrder">156</P>
+      <P Name="Points">[143, 0; 0, -105]</P>
+      <P Name="Dst">140#in:1</P>
+    </Branch>
+  </Line>
+  <Line>
+    <P Name="ZOrder">159</P>
+    <P Name="Src">139#out:1</P>
+    <P Name="Dst">172#in:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">160</P>
+    <P Name="Src">177#out:1</P>
+    <P Name="Dst">144#in:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">161</P>
+    <P Name="Src">137#out:1</P>
+    <P Name="Dst">170#in:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">162</P>
+    <P Name="Src">142#out:1</P>
+    <P Name="Dst">177#in:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">177</P>
+    <P Name="Src">11#out:1</P>
+    <P Name="Dst">5#in:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">178</P>
+    <P Name="Src">5#out:1</P>
+    <P Name="Dst">72#in:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">179</P>
+    <P Name="Src">4#out:1</P>
+    <P Name="Dst">11#in:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">183</P>
+    <P Name="Src">12#out:1</P>
+    <P Name="Points">[-210, 0; 0, -45]</P>
+    <Branch>
+      <P Name="ZOrder">186</P>
+      <P Name="Dst">180#in:1</P>
+    </Branch>
+    <Branch>
+      <P Name="ZOrder">185</P>
+      <P Name="Dst">4#in:2</P>
+    </Branch>
+  </Line>
+  <Line>
+    <P Name="ZOrder">181</P>
+    <P Name="Src">181#out:1</P>
+    <P Name="Dst">50#in:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">182</P>
+    <P Name="Src">50#out:1</P>
+    <P Name="Points">[8, 0]</P>
+    <Branch>
+      <P Name="ZOrder">213</P>
+      <P Name="Points">[0, 188; 1597, 0]</P>
+      <P Name="Dst">36#in:2</P>
+    </Branch>
+    <Branch>
+      <P Name="ZOrder">212</P>
+      <P Name="Dst">4#in:1</P>
+    </Branch>
+  </Line>
+  <Line>
+    <P Name="ZOrder">187</P>
+    <P Name="Src">6#out:1</P>
+    <P Name="Points">[15, 0]</P>
+    <Branch>
+      <P Name="ZOrder">189</P>
+      <P Name="Points">[0, -60]</P>
+      <P Name="Dst">52#in:1</P>
+    </Branch>
+    <Branch>
+      <P Name="ZOrder">188</P>
+      <P Name="Dst">51#in:1</P>
+    </Branch>
+  </Line>
+  <Line>
+    <P Name="ZOrder">191</P>
+    <P Name="Src">36#out:1</P>
+    <P Name="Dst">78#in:4</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">192</P>
+    <P Name="Src">52#out:1</P>
+    <P Name="Points">[45, 0; 0, -50]</P>
+    <P Name="Dst">78#in:3</P>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">193</P>
+    <P Name="Src">7#rconn:1</P>
+    <P Name="Points">[248, 0; 0, 45]</P>
+    <P Name="Dst">6#lconn:1</P>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">194</P>
+    <P Name="Src">9#rconn:1</P>
+    <P Name="Points">[83, 0; 0, 10]</P>
+    <P Name="Dst">6#lconn:3</P>
+  </Line>
+  <Line LineType="Connection">
+    <P Name="ZOrder">195</P>
+    <P Name="Src">8#rconn:1</P>
+    <P Name="Points">[132, 0; 0, 30]</P>
+    <P Name="Dst">6#lconn:2</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">197</P>
+    <P Name="Src">38#out:1</P>
+    <P Name="Points">[-105, 0]</P>
+    <P Name="Dst">6#in:1</P>
+  </Line>
+  <Line>
+    <P Name="ZOrder">202</P>
+    <P Name="Src">46#out:1</P>
+    <P Name="Points">[146, 0]</P>
+    <Branch>
+      <P Name="ZOrder">204</P>
+      <P Name="Points">[0, -205]</P>
+      <P Name="Dst">78#in:2</P>
+    </Branch>
+    <Branch>
+      <P Name="ZOrder">203</P>
+      <P Name="Dst">182#in:1</P>
+    </Branch>
+  </Line>
+  <Line>
+    <P Name="ZOrder">209</P>
+    <P Name="Src">51#out:1</P>
+    <P Name="Points">[57, 0]</P>
+    <Branch>
+      <P Name="ZOrder">214</P>
+      <P Name="Points">[0, -95]</P>
+      <P Name="Dst">36#in:1</P>
+    </Branch>
+    <Branch>
+      <P Name="ZOrder">211</P>
+      <P Name="Points">[0, 400]</P>
+      <P Name="Dst">12#in:1</P>
+    </Branch>
+  </Line>
+  <Line>
+    <P Name="ZOrder">215</P>
+    <P Name="Src">180#out:1</P>
+    <P Name="Points">[135, 0]</P>
+    <P Name="Dst">5#in:2</P>
+  </Line>
+</System>
